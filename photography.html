@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photography — Prasad Nagendra</title>
+<meta name="description" content="Photography by Prasad Nagendra — portraits, high fashion, headshots, product and fine art.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg: #fbf3e4;
+    --bg-raised: #f1e2c7;
+    --ink: #2a2016;
+    --ink-dim: #7a6b54;
+    --line: #e3d2ac;
+    --moss: #2f6e62;
+    --moss-bright: #3f8b7c;
+    --ochre: #c9932e;
+    --ochre-bright: #dda63f;
+    --serif: 'Space Grotesk', sans-serif;
+    --sans: 'Inter', sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+    --nav-serif: 'Cormorant Garamond', serif;
+    --plex-mono: 'IBM Plex Mono', monospace;
+  }
+
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-weight:300;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; }
+  }
+  a{ color:inherit; text-decoration:none; }
+  img{ display:block; max-width:100%; }
+  ::selection{ background:var(--ochre); color:var(--bg); }
+  :focus-visible{ outline: 2px solid var(--ochre-bright); outline-offset: 3px; }
+
+  .wrap{
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 clamp(20px, 5vw, 72px);
+  }
+
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--moss-bright);
+  }
+
+  /* ---------- nav (matches index.html) ---------- */
+  header.site-nav{
+    position:absolute;
+    top:0; left:0; right:0;
+    z-index:50;
+    padding: 22px 0;
+    background: transparent;
+  }
+  header.site-nav .wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .nav-links{
+    display:flex;
+    gap: clamp(16px, 3vw, 40px);
+    list-style:none;
+  }
+  .nav-links a{
+    font-family:var(--nav-serif);
+    font-size:22px;
+    font-weight:500;
+    letter-spacing:0.02em;
+    color:var(--ink);
+    padding-bottom:2px;
+    border-bottom:1px solid transparent;
+    transition:color 0.3s ease, border-color 0.3s ease;
+  }
+  .nav-links a:hover{ color:var(--moss); border-color: var(--moss); }
+  .nav-links a.current{ color:var(--moss); border-color: var(--moss); }
+  .nav-mark{
+    font-family:var(--nav-serif);
+    font-size:56px;
+    font-weight:600;
+    letter-spacing:0.01em;
+    color:var(--ink);
+    transition:color 0.3s ease;
+  }
+  .nav-mark:hover{ color:var(--moss); }
+  @media (max-width: 640px){
+    .nav-mark{ font-size:30px; }
+    .nav-links a{ font-size:15px; }
+  }
+
+  /* ---------- page intro ---------- */
+  .page-hero{
+    padding: clamp(140px, 20vw, 220px) 0 clamp(48px, 7vw, 80px);
+    border-bottom:1px solid var(--line);
+  }
+  .page-hero h1{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(2.4rem, 6vw, 4.4rem);
+    letter-spacing:-0.01em;
+    line-height:1.05;
+  }
+  .page-hero p{
+    margin-top:20px;
+    max-width:56ch;
+    font-family:var(--plex-mono);
+    font-size:clamp(0.9rem, 1.4vw, 1.05rem);
+    line-height:1.7;
+    color:var(--ink-dim);
+  }
+
+  .reveal{
+    opacity:0;
+    transform:translateY(24px);
+    transition: opacity 0.8s cubic-bezier(.16,.84,.44,1), transform 0.8s cubic-bezier(.16,.84,.44,1);
+  }
+  .reveal.is-visible{ opacity:1; transform:translateY(0); }
+
+  /* ---------- category sections ---------- */
+  section.category{
+    padding: clamp(56px, 8vw, 96px) 0;
+    border-bottom:1px solid var(--line);
+  }
+  .category-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:24px;
+    margin-bottom: clamp(32px, 5vw, 56px);
+    flex-wrap:wrap;
+  }
+  .category-head h2{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(1.7rem, 3.6vw, 2.6rem);
+    letter-spacing:-0.01em;
+  }
+  .category-head .lede{
+    max-width:40ch;
+    color:var(--ink-dim);
+    font-size:0.92rem;
+    line-height:1.6;
+  }
+
+  .subhead{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--ink-dim);
+    margin: clamp(32px, 5vw, 48px) 0 18px;
+    padding-top: 20px;
+    border-top:1px solid var(--line);
+  }
+  .subhead:first-of-type{ margin-top:0; }
+
+  /* ---------- masonry-ish photo grid ---------- */
+  .photo-grid{
+    columns: 3 280px;
+    column-gap: clamp(12px, 1.6vw, 20px);
+  }
+  .photo-grid figure{
+    break-inside: avoid;
+    margin-bottom: clamp(12px, 1.6vw, 20px);
+    position:relative;
+    overflow:hidden;
+    background:var(--bg-raised);
+    cursor: zoom-in;
+  }
+  .photo-grid img{
+    width:100%;
+    height:auto;
+    display:block;
+    filter: saturate(1.02) contrast(1.02);
+    transition: transform 0.7s cubic-bezier(.16,.84,.44,1);
+  }
+  .photo-grid figure:hover img{ transform: scale(1.035); }
+
+  @media (max-width: 720px){
+    .photo-grid{ columns: 2 160px; }
+  }
+  @media (max-width: 460px){
+    .photo-grid{ columns: 1; }
+  }
+
+  /* uniform grid variant — even tiles instead of masonry columns */
+  .photo-grid.grid-uniform{
+    columns: unset;
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: clamp(12px, 1.6vw, 20px);
+  }
+  .photo-grid.grid-uniform figure{
+    margin-bottom:0;
+    aspect-ratio: 4 / 5;
+  }
+  .photo-grid.grid-uniform img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+  @media (max-width: 460px){
+    .photo-grid.grid-uniform{ grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* ---------- fine art gated section ---------- */
+  section.fine-art{
+    padding: clamp(56px, 8vw, 96px) 0 clamp(80px, 10vw, 120px);
+  }
+  .fa-notice{
+    max-width:60ch;
+    margin-bottom: clamp(28px, 4vw, 40px);
+    padding: 20px 24px;
+    border:1px solid var(--line);
+    border-radius:4px;
+    background: var(--bg-raised);
+  }
+  .fa-notice p{
+    font-family:var(--plex-mono);
+    font-size:0.85rem;
+    line-height:1.7;
+    color:var(--ink-dim);
+  }
+  .fa-gate{
+    text-align:center;
+    padding: clamp(48px, 8vw, 80px) 20px;
+    border:1px dashed var(--line);
+  }
+  .fa-gate p{
+    font-family:var(--plex-mono);
+    font-size:0.9rem;
+    color:var(--ink-dim);
+    margin-bottom:20px;
+  }
+  .fa-gate-btn{
+    display:inline-block;
+    font-family:var(--mono);
+    font-size:0.78rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--bg);
+    background:var(--ink);
+    padding:14px 28px;
+    border-radius:999px;
+    cursor:pointer;
+    border:none;
+    transition: background 0.3s ease;
+  }
+  .fa-gate-btn:hover{ background:var(--moss); }
+  #faContent{ display:none; }
+  #faContent.open{ display:block; }
+
+  /* ---------- lightbox ---------- */
+  #lightbox{
+    position:fixed;
+    inset:0;
+    z-index:200;
+    background:rgba(20,15,10,0.94);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding: 40px 20px;
+  }
+  #lightbox.open{ display:flex; }
+  #lightbox{ overflow:hidden; }
+  #lightbox img{
+    max-width:100%;
+    max-height:88vh;
+    width:auto;
+    margin:0 auto;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    transition: transform 0.35s cubic-bezier(.16,.84,.44,1);
+  }
+  @media (hover: hover) and (pointer: fine){
+    #lightbox img{ cursor: zoom-in; }
+    #lightbox img.zoomed{ cursor: zoom-out; }
+  }
+  #lightboxClose{
+    position:fixed;
+    top:24px; right:24px;
+    z-index:201;
+    background:none;
+    border:none;
+    color:#fff;
+    font-size:1.4rem;
+    cursor:pointer;
+    width:44px; height:44px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.1);
+  }
+  #lightboxClose:hover{ background:rgba(255,255,255,0.2); }
+  .lightbox-nav{
+    position:fixed;
+    top:50%;
+    transform:translateY(-50%);
+    z-index:201;
+    background:rgba(255,255,255,0.1);
+    border:none;
+    color:#fff;
+    width:52px; height:52px;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:1.3rem;
+    font-family:var(--serif);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition: background 0.2s ease;
+  }
+  .lightbox-nav:hover{ background:rgba(255,255,255,0.2); }
+  #lightboxPrev{ left:16px; }
+  #lightboxNext{ right:16px; }
+  @media (max-width:640px){
+    .lightbox-nav{ width:42px; height:42px; font-size:1.1rem; }
+    #lightboxPrev{ left:6px; }
+    #lightboxNext{ right:6px; }
+  }
+  #lightboxCounter{
+    position:fixed;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:201;
+    font-family:var(--mono);
+    font-size:0.75rem;
+    letter-spacing:0.06em;
+    color:rgba(255,255,255,0.7);
+  }
+
+  /* ---------- footer ---------- */
+  footer{
+    padding: 32px 0 48px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:14px;
+  }
+  footer .coord{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    color:var(--ink-dim);
+  }
+  footer a{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--ink-dim);
+    transition:color 0.3s ease;
+  }
+  footer a:hover{ color:var(--ink); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  "name": "Photography by Prasad Nagendra",
+  "description": "Portraits, high fashion, headshots, product and fine art photography by Prasad Nagendra, documentary filmmaker and photographer based in Bengaluru, India.",
+  "author": {
+    "@type": "Person",
+    "name": "B R Nagendra Prasad",
+    "alternateName": "Prasad Nagendra",
+    "url": "https://prasadnagendra.com/"
+  }
+}
+</script>
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="wrap">
+    <ul class="nav-links left">
+      <li><a href="index.html#work">Films</a></li>
+      <li><a href="photography.html" class="current">Photography</a></li>
+    </ul>
+    <a href="index.html" class="nav-mark">Prasad Nagendra</a>
+    <ul class="nav-links right">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap reveal">
+    <span class="eyebrow">Photography</span>
+    <h1 style="margin-top:16px;">Stills, between the frames.</h1>
+    <p>A selection of portraits, fashion, headshots and product work — shot in the same spirit as the films: patient, human, and led by natural light wherever possible.</p>
+  </div>
+</section>
+
+<!-- ============ PORTRAITS ============ -->
+<section class="category" id="portraits">
+  <div class="wrap">
+    <div class="category-head reveal">
+      <h2>Portraits</h2>
+      <p class="lede">Faces met along the way — children, documentary moments, and fashion-led portraiture.</p>
+    </div>
+
+    <div class="subhead reveal">Children</div>
+    <div class="photo-grid reveal">
+      <figure><img src="photos/portraits-children-dsc01080.webp" alt="Two boys laughing" loading="lazy"></figure>
+      <figure><img src="photos/portraits-children-dsc01085.webp" alt="Group of five children" loading="lazy"></figure>
+      <figure><img src="photos/portraits-children-dsc00897.webp" alt="Children pointing at camera" loading="lazy"></figure>
+      <figure><img src="photos/portraits-children-dsc00364.webp" alt="Grandmother with a group of boys" loading="lazy"></figure>
+    </div>
+
+    <div class="subhead reveal">Drama</div>
+    <div class="photo-grid reveal">
+      <figure><img src="photos/portraits-drama-veeralabs.webp" alt="Steel factory worker with sparks" loading="lazy"></figure>
+      <figure><img src="photos/portraits-drama-dsc00518.webp" alt="Man resting on a hospital bed" loading="lazy"></figure>
+      <figure><img src="photos/portraits-drama-dsc00266.webp" alt="Masked portrait, striking eyes" loading="lazy"></figure>
+      <figure><img src="photos/portraits-drama-dsc00656.webp" alt="Low-light shelter portrait" loading="lazy"></figure>
+      <figure><img src="photos/portraits-drama-dsc00467.webp" alt="Man in a wheelchair, smiling" loading="lazy"></figure>
+      <figure><img src="photos/portraits-drama-dsc00375.webp" alt="Two women embracing" loading="lazy"></figure>
+    </div>
+
+    <div class="subhead reveal">Fashion</div>
+    <div class="photo-grid reveal">
+      <figure><img src="photos/portraits-fashion-dsc03083.webp" alt="Editorial portrait in white dress" loading="lazy"></figure>
+      <figure><img src="photos/portraits-fashion-dsc08825.webp" alt="Parking garage editorial portrait" loading="lazy"></figure>
+      <figure><img src="photos/portraits-fashion-tbp-3.webp" alt="Black and white artistic portrait" loading="lazy"></figure>
+      <figure><img src="photos/portraits-fashion-dsc04212.webp" alt="Streetwear portrait with sunglasses" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HIGH FASHION ============ -->
+<section class="category" id="high-fashion">
+  <div class="wrap">
+    <div class="category-head reveal">
+      <h2>High Fashion</h2>
+      <p class="lede">Bold styling, editorial light, and a willingness to have fun with it.</p>
+    </div>
+    <div class="photo-grid grid-uniform reveal">
+      <figure><img src="photos/highfashion-dsc01328.webp" alt="Editorial portrait in checkered suit" loading="lazy"></figure>
+      <figure><img src="photos/highfashion-dsc01337.webp" alt="Low-angle editorial portrait in suit" loading="lazy"></figure>
+      <figure><img src="photos/highfashion-dsc04145.webp" alt="Editorial portrait against blue sky" loading="lazy"></figure>
+      <figure><img src="photos/highfashion-dsc04126.webp" alt="Close-up editorial portrait against blue sky" loading="lazy"></figure>
+      <figure><img src="photos/highfashion-dsc03945.webp" alt="Full-length editorial portrait outdoors" loading="lazy"></figure>
+      <figure><img src="photos/highfashion-dsc01134.webp" alt="Trio of models poolside" loading="lazy"></figure>
+      <figure><img src="photos/highfashion-dsc00917.webp" alt="Model in yellow patterned jacket" loading="lazy"></figure>
+      <figure><img src="photos/highfashion-dsc00829.webp" alt="Model seated poolside in patterned kimono" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HEADSHOTS ============ -->
+<section class="category" id="headshots">
+  <div class="wrap">
+    <div class="category-head reveal">
+      <h2>Headshots</h2>
+      <p class="lede">Clean studio work — for actors, professionals, and brand talent.</p>
+    </div>
+    <div class="photo-grid reveal">
+      <figure><img src="photos/headshots-dsc06486.webp" alt="Studio headshot, denim jacket" loading="lazy"></figure>
+      <figure><img src="photos/headshots-dsc06290.webp" alt="Studio portrait, vintage styling" loading="lazy"></figure>
+      <figure><img src="photos/headshots-dsc06411.webp" alt="Studio portrait, playful pose" loading="lazy"></figure>
+      <figure><img src="photos/headshots-dsc05863.webp" alt="Studio portrait in bridal saree" loading="lazy"></figure>
+      <figure><img src="photos/headshots-dsc05886.webp" alt="Studio portrait, saree in motion" loading="lazy"></figure>
+      <figure><img src="photos/headshots-dsc06023.webp" alt="Studio portrait, magenta saree" loading="lazy"></figure>
+      <figure><img src="photos/headshots-dsc05703.webp" alt="Studio portrait, dance pose in yellow lehenga" loading="lazy"></figure>
+      <figure><img src="photos/headshots-dsc06137.webp" alt="Studio portrait, white and red outfit" loading="lazy"></figure>
+      <figure><img src="photos/headshots-dsc04766.webp" alt="Studio headshot, warm smile" loading="lazy"></figure>
+      <figure><img src="photos/headshots-dsc05577.webp" alt="Studio headshot, leather jacket" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCT ============ -->
+<section class="category" id="product">
+  <div class="wrap">
+    <div class="category-head reveal">
+      <h2>Product</h2>
+      <p class="lede">Commercial work for brands — lifestyle, editorial, and studio product photography.</p>
+    </div>
+    <div class="photo-grid reveal">
+      <figure><img src="photos/product-dsc06755.webp" alt="Close-up detail of a green leather bag" loading="lazy"></figure>
+      <figure><img src="photos/product-dsc06325.webp" alt="Red bag hanging on a fire hydrant" loading="lazy"></figure>
+      <figure><img src="photos/product-dsc06511.webp" alt="Model with red bag in an urban setting" loading="lazy"></figure>
+      <figure><img src="photos/product-dsc06129.webp" alt="Model with green bag on a basketball court" loading="lazy"></figure>
+      <figure><img src="photos/product-dsc06055.webp" alt="Model leaning against a wall with red bag" loading="lazy"></figure>
+      <figure><img src="photos/product-dsc05938.webp" alt="Candid walking shot with red bag" loading="lazy"></figure>
+      <figure><img src="photos/product-dsc06551.webp" alt="Focus-pulled shot of a green bag" loading="lazy"></figure>
+      <figure><img src="photos/product-dsc06492.webp" alt="Model with blue bag among sculptural forms" loading="lazy"></figure>
+      <figure><img src="photos/product-dsc06084.webp" alt="Model with blue bag against geometric backdrop" loading="lazy"></figure>
+      <figure><img src="photos/product-dsc04528.webp" alt="Editorial shot of serum application" loading="lazy"></figure>
+      <figure><img src="photos/product-dsc05521.webp" alt="Floating product commercial shot" loading="lazy"></figure>
+      <figure><img src="photos/product-dsc05509.webp" alt="Joyful commercial shot with hair product" loading="lazy"></figure>
+      <figure><img src="photos/product-dsc04498.webp" alt="Male model demonstrating hair product" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINE ART (gated) ============ -->
+<section class="fine-art" id="fine-art">
+  <div class="wrap">
+    <div class="category-head reveal">
+      <h2>Fine Art</h2>
+      <p class="lede">A separate, more personal body of work.</p>
+    </div>
+
+    <div class="fa-notice reveal">
+      <p>This collection contains artistic nude photography. It's kept separate from the rest of the portfolio on purpose — click through only if that's something you want to see.</p>
+    </div>
+
+    <div class="fa-gate reveal" id="faGate">
+      <p>Fine Art — artistic nude work, viewer discretion advised.</p>
+      <button class="fa-gate-btn" id="faGateBtn" type="button">View the collection</button>
+    </div>
+
+    <div id="faContent">
+      <div class="photo-grid">
+        <figure><img src="photos/fineart-fa2-2.webp" alt="Fine art portrait in a garden, seated" loading="lazy"></figure>
+        <figure><img src="photos/fineart-dsc09841.webp" alt="Fine art portrait on grass beneath palms" loading="lazy"></figure>
+        <figure><img src="photos/fineart-dsc09827.webp" alt="Fine art portrait, reclining on grass" loading="lazy"></figure>
+        <figure><img src="photos/fineart-dsc09867.webp" alt="Fine art portrait framed by palm fronds" loading="lazy"></figure>
+        <figure><img src="photos/fineart-dsc09979.webp" alt="Fine art portrait, arms raised, symmetrical pose" loading="lazy"></figure>
+        <figure><img src="photos/fineart-dsc09967.webp" alt="Fine art portrait, arms crossed forward" loading="lazy"></figure>
+        <figure><img src="photos/fineart-dsc00102.webp" alt="Fine art headstand silhouette framed by trees" loading="lazy"></figure>
+        <figure><img src="photos/fineart-dsc00082.webp" alt="Fine art headstand, crossed legs" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;">
+    <span class="coord">© 2026 Prasad Nagendra — Built with care.</span>
+    <a href="index.html">Back to Films</a>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div id="lightbox">
+  <button id="lightboxClose" aria-label="Close">✕</button>
+  <button class="lightbox-nav" id="lightboxPrev" aria-label="Previous image">←</button>
+  <img id="lightboxImg" src="" alt="">
+  <button class="lightbox-nav" id="lightboxNext" aria-label="Next image">→</button>
+  <span id="lightboxCounter"></span>
+</div>
+
+<script>
+  // Scroll-reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('is-visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Fine Art gate
+  const faGate = document.getElementById('faGate');
+  const faGateBtn = document.getElementById('faGateBtn');
+  const faContent = document.getElementById('faContent');
+  faGateBtn.addEventListener('click', () => {
+    faContent.classList.add('open');
+    faGate.style.display = 'none';
+    io.observe(faContent.querySelector('.photo-grid')) || null;
+  });
+
+  // Lightbox — navigates within the same grid section the photo was opened from
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxClose = document.getElementById('lightboxClose');
+  const lightboxPrev = document.getElementById('lightboxPrev');
+  const lightboxNext = document.getElementById('lightboxNext');
+  const lightboxCounter = document.getElementById('lightboxCounter');
+
+  let currentGroup = [];
+  let currentIndex = 0;
+
+  function openLightbox(imgEl){
+    const grid = imgEl.closest('.photo-grid');
+    currentGroup = Array.from(grid.querySelectorAll('img'));
+    currentIndex = currentGroup.indexOf(imgEl);
+    showCurrent();
+    lightbox.classList.add('open');
+  }
+  function showCurrent(){
+    const img = currentGroup[currentIndex];
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+    lightboxCounter.textContent = (currentIndex + 1) + ' / ' + currentGroup.length;
+    resetZoom();
+  }
+  function showNext(){ currentIndex = (currentIndex + 1) % currentGroup.length; showCurrent(); }
+  function showPrev(){ currentIndex = (currentIndex - 1 + currentGroup.length) % currentGroup.length; showCurrent(); }
+  function closeLightbox(){ lightbox.classList.remove('open'); lightboxImg.src=''; currentGroup=[]; resetZoom(); }
+
+  // Click-to-zoom — desktop only (mouse/trackpad); mobile relies on native pinch-zoom
+  const isDesktopPointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  let isZoomed = false;
+  function resetZoom(){
+    isZoomed = false;
+    lightboxImg.classList.remove('zoomed');
+    lightboxImg.style.transform = '';
+    lightboxImg.style.transformOrigin = '';
+  }
+  if(isDesktopPointer){
+    lightboxImg.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if(!isZoomed){
+        const rect = lightboxImg.getBoundingClientRect();
+        const originX = ((e.clientX - rect.left) / rect.width) * 100;
+        const originY = ((e.clientY - rect.top) / rect.height) * 100;
+        lightboxImg.style.transformOrigin = originX + '% ' + originY + '%';
+        lightboxImg.style.transform = 'scale(2.2)';
+        lightboxImg.classList.add('zoomed');
+        isZoomed = true;
+      } else {
+        resetZoom();
+      }
+    });
+  }
+
+  document.querySelectorAll('.photo-grid figure img').forEach(img => {
+    img.addEventListener('click', () => openLightbox(img));
+  });
+
+  lightboxClose.addEventListener('click', closeLightbox);
+  lightboxNext.addEventListener('click', (e) => { e.stopPropagation(); showNext(); });
+  lightboxPrev.addEventListener('click', (e) => { e.stopPropagation(); showPrev(); });
+  lightbox.addEventListener('click', (e) => { if(e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', (e) => {
+    if(!lightbox.classList.contains('open')) return;
+    if(e.key === 'Escape') closeLightbox();
+    if(e.key === 'ArrowRight' && !isZoomed) showNext();
+    if(e.key === 'ArrowLeft' && !isZoomed) showPrev();
+  });
+
+  // Basic swipe support for mobile
+  let touchStartX = 0;
+  lightbox.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].screenX; });
+  lightbox.addEventListener('touchend', (e) => {
+    if(isZoomed) return;
+    const dx = e.changedTouches[0].screenX - touchStartX;
+    if(Math.abs(dx) > 50){ dx < 0 ? showNext() : showPrev(); }
+  });
+</script>
+
+</body>
+</html>
