@@ -832,195 +832,6 @@
   }
   .social-links a:hover{ color:var(--ink); }
 
-  /* ---------- feedback mode ---------- */
-  #fbToggle{
-    position:fixed;
-    right: 22px;
-    bottom: 22px;
-    z-index:200;
-    font-family:var(--mono);
-    font-size:0.75rem;
-    letter-spacing:0.06em;
-    background: var(--ink);
-    color: var(--bg);
-    border:none;
-    border-radius:999px;
-    padding:13px 20px;
-    cursor:pointer;
-    box-shadow: 0 6px 20px rgba(42,32,22,0.25);
-    transition: transform 0.2s ease, background 0.2s ease;
-  }
-  #fbToggle:hover{ transform:translateY(-2px); }
-  #fbToggle.active{ background: var(--ochre); color:#fff; }
-
-  body.fb-mode section, body.fb-mode header, body.fb-mode .partners, body.fb-mode footer{
-    cursor: crosshair;
-  }
-  body.fb-mode [data-fb-label]:hover{
-    outline: 2px dashed var(--ochre-bright);
-    outline-offset: -2px;
-  }
-  body.fb-mode [data-fb-label]:hover::before{
-    content: attr(data-fb-label);
-    position:absolute;
-    top:8px; left:8px;
-    z-index:60;
-    font-family:var(--mono);
-    font-size:0.68rem;
-    letter-spacing:0.06em;
-    text-transform:uppercase;
-    background: var(--ochre);
-    color:#fff;
-    padding:4px 10px;
-    border-radius:4px;
-    pointer-events:none;
-  }
-  body.fb-mode section, body.fb-mode header, body.fb-mode .partners, body.fb-mode footer{
-    position:relative;
-  }
-
-  #fbForm{
-    position:fixed;
-    left:50%;
-    bottom: 90px;
-    transform:translateX(-50%);
-    z-index:210;
-    width:min(440px, calc(100vw - 40px));
-    background: var(--bg);
-    border:1px solid var(--line);
-    border-radius:10px;
-    box-shadow: 0 14px 40px rgba(42,32,22,0.25);
-    padding:18px;
-    display:none;
-  }
-  #fbForm.open{ display:block; }
-  #fbForm .fb-label{
-    font-family:var(--mono);
-    font-size:0.72rem;
-    letter-spacing:0.06em;
-    text-transform:uppercase;
-    color:var(--ochre);
-    margin-bottom:10px;
-    display:block;
-  }
-  #fbForm textarea{
-    width:100%;
-    min-height:80px;
-    resize:vertical;
-    font-family:var(--sans);
-    font-size:0.9rem;
-    color:var(--ink);
-    background: var(--bg-raised);
-    border:1px solid var(--line);
-    border-radius:6px;
-    padding:10px;
-  }
-  #fbForm .fb-actions{
-    display:flex;
-    justify-content:flex-end;
-    gap:10px;
-    margin-top:12px;
-  }
-  #fbForm button{
-    font-family:var(--mono);
-    font-size:0.72rem;
-    letter-spacing:0.04em;
-    border-radius:6px;
-    padding:8px 14px;
-    cursor:pointer;
-    border:1px solid var(--line);
-    background:transparent;
-    color:var(--ink-dim);
-  }
-  #fbForm button.fb-save{
-    background: var(--moss);
-    border-color: var(--moss);
-    color:#fff;
-  }
-
-  #fbPanel{
-    position:fixed;
-    top:0; right:0;
-    height:100vh;
-    width: min(340px, 88vw);
-    background: var(--bg);
-    border-left:1px solid var(--line);
-    z-index:190;
-    transform:translateX(100%);
-    transition: transform 0.35s cubic-bezier(.16,.84,.44,1);
-    display:flex;
-    flex-direction:column;
-    padding: 24px 20px;
-  }
-  #fbPanel.open{ transform:translateX(0); }
-  #fbPanel h3{
-    font-family:var(--serif);
-    font-size:1.2rem;
-    margin-bottom:4px;
-  }
-  #fbPanel .fb-count{
-    font-family:var(--mono);
-    font-size:0.72rem;
-    color:var(--ink-dim);
-    margin-bottom:18px;
-  }
-  #fbList{
-    flex:1;
-    overflow-y:auto;
-    display:flex;
-    flex-direction:column;
-    gap:12px;
-  }
-  .fb-item{
-    border:1px solid var(--line);
-    border-radius:8px;
-    padding:12px;
-  }
-  .fb-item .fb-item-label{
-    font-family:var(--mono);
-    font-size:0.68rem;
-    text-transform:uppercase;
-    letter-spacing:0.05em;
-    color:var(--ochre);
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-  }
-  .fb-item .fb-item-label button{
-    background:none; border:none; color:var(--ink-dim); cursor:pointer; font-size:0.9rem;
-  }
-  .fb-item p{
-    margin-top:6px;
-    font-size:0.87rem;
-    color:var(--ink);
-    line-height:1.5;
-  }
-  #fbCopyBtn{
-    margin-top:16px;
-    font-family:var(--mono);
-    font-size:0.78rem;
-    letter-spacing:0.05em;
-    background: var(--ink);
-    color: var(--bg);
-    border:none;
-    border-radius:8px;
-    padding:12px;
-    cursor:pointer;
-  }
-  #fbEmpty{
-    font-size:0.85rem;
-    color:var(--ink-dim);
-    line-height:1.6;
-  }
-  #fbPanelClose{
-    position:absolute;
-    top:20px; right:20px;
-    background:none;
-    border:none;
-    font-size:1.1rem;
-    color:var(--ink-dim);
-    cursor:pointer;
-  }
 </style>
 <script type="application/ld+json">
 {
@@ -1070,7 +881,7 @@
   <div class="fill" id="expFill"></div>
 </div>
 
-<header class="site-nav" data-fb-label="Navigation">
+<header class="site-nav">
   <div class="wrap">
     <ul class="nav-links left">
       <li><a href="#work">Films</a></li>
@@ -1108,7 +919,7 @@
 </div>
 
 <!-- ============ HERO ============ -->
-<section id="top" class="hero" style="border-top:none; padding:0;" data-fb-label="Hero">
+<section id="top" class="hero" style="border-top:none; padding:0;">
   <div class="hero-fallback"></div>
   <!-- Showreel embed, sourced from https://vimeo.com/1202589378 -->
   <div class="hero-embed-wrap">
@@ -1129,7 +940,7 @@
 </section>
 
 <!-- ============ STATEMENT ============ -->
-<section data-fb-label="Statement">
+<section>
   <div class="wrap reveal">
     <p class="statement">
       Prasad is an independent documentary &amp; ad filmmaker and cinematographer working
@@ -1143,7 +954,7 @@
 </section>
 
 <!-- ============ SELECTED WORK ============ -->
-<section id="work" data-fb-label="Selected Films">
+<section id="work">
   <div class="wrap">
     <div class="section-head reveal">
       <h2>Selected Films</h2>
@@ -1352,7 +1163,7 @@
 </section>
 
 <!-- ============ SKILLS ============ -->
-<section id="skills" data-fb-label="Skills">
+<section id="skills">
   <div class="wrap">
     <div class="skills-layout">
       <div class="reveal">
@@ -1399,7 +1210,7 @@
 </section>
 
 <!-- ============ PARTNERS MARQUEE ============ -->
-<div class="partners" data-fb-label="Partners Marquee">
+<div class="partners">
   <div class="wrap">
     <span class="eyebrow" style="display:block; margin-bottom:20px;">Esteemed Clientele</span>
   </div>
@@ -1509,7 +1320,7 @@
 </div>
 
 <!-- ============ IMPACT ============ -->
-<section data-fb-label="Impact">
+<section>
   <div class="wrap">
     <div class="section-head reveal">
       <h2>Impact</h2>
@@ -1533,7 +1344,7 @@
 </section>
 
 <!-- ============ ABOUT / CONTACT ============ -->
-<section id="about" data-fb-label="About">
+<section id="about">
   <div class="wrap">
     <div class="section-head reveal">
       <h2>About</h2>
@@ -1563,7 +1374,7 @@
   </div>
 </section>
 
-<section id="contact" class="contact" data-fb-label="Contact">
+<section id="contact" class="contact">
   <div class="wrap reveal">
     <span class="eyebrow">Get in touch</span>
     <h2 style="margin-top:18px;">Tell it true.<br>Tell it human.</h2>
@@ -1572,7 +1383,7 @@
   </div>
 </section>
 
-<footer data-fb-label="Footer">
+<footer>
   <div class="wrap" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;">
     <span class="coord">© 2026 B R Nagendra Prasad — Built with care.</span>
     <ul class="social-links">
@@ -1581,29 +1392,6 @@
     </ul>
   </div>
 </footer>
-
-<!-- ============ FEEDBACK MODE UI ============ -->
-<button id="fbToggle" type="button">💬 Feedback Mode: Off</button>
-
-<div id="fbForm">
-  <span class="fb-label" id="fbFormLabel">Section</span>
-  <textarea id="fbTextarea" placeholder="What would you change here?"></textarea>
-  <div class="fb-actions">
-    <button type="button" id="fbCancel">Cancel</button>
-    <button type="button" class="fb-save" id="fbSave">Save note</button>
-  </div>
-</div>
-
-<div id="fbPanel">
-  <button id="fbPanelClose" aria-label="Close feedback panel">✕</button>
-  <h3>Your Feedback</h3>
-  <div class="fb-count" id="fbCount">0 notes</div>
-  <div id="fbList"></div>
-  <p id="fbEmpty">Turn on Feedback Mode, then click any section on the page to leave a note there. Notes collect here — copy them all and paste into chat when you're ready.</p>
-  <button id="fbCopyBtn" type="button">Copy all feedback</button>
-  <textarea id="fbCopyText" readonly style="display:none; width:100%; min-height:140px; margin-top:10px; font-family:var(--mono); font-size:0.78rem; color:var(--ink); background:var(--bg-raised); border:1px solid var(--line); border-radius:6px; padding:10px;"></textarea>
-  <p id="fbCopyHint" style="display:none; font-size:0.75rem; color:var(--ink-dim); margin-top:6px;">Tap inside the box above, select all (Ctrl/Cmd+A), then copy (Ctrl/Cmd+C) — then paste it into chat.</p>
-</div>
 
 <script>
   // Mobile hamburger menu — also pauses/resumes the hero background video
@@ -1703,133 +1491,6 @@
   window.addEventListener('scroll', updateExpedition, { passive:true });
   updateExpedition();
 
-  // ---------- Feedback mode ----------
-  const fbToggle = document.getElementById('fbToggle');
-  const fbForm = document.getElementById('fbForm');
-  const fbFormLabel = document.getElementById('fbFormLabel');
-  const fbTextarea = document.getElementById('fbTextarea');
-  const fbSave = document.getElementById('fbSave');
-  const fbCancel = document.getElementById('fbCancel');
-  const fbPanel = document.getElementById('fbPanel');
-  const fbPanelClose = document.getElementById('fbPanelClose');
-  const fbList = document.getElementById('fbList');
-  const fbCount = document.getElementById('fbCount');
-  const fbEmpty = document.getElementById('fbEmpty');
-  const fbCopyBtn = document.getElementById('fbCopyBtn');
-  const fbCopyText = document.getElementById('fbCopyText');
-  const fbCopyHint = document.getElementById('fbCopyHint');
-
-  let fbActive = false;
-  let fbNotes = []; // { label, text }
-  let fbPendingLabel = null;
-
-  function renderFbList(){
-    fbList.innerHTML = '';
-    fbCount.textContent = fbNotes.length + (fbNotes.length === 1 ? ' note' : ' notes');
-    fbEmpty.style.display = fbNotes.length ? 'none' : 'block';
-    fbNotes.forEach((note, i) => {
-      const item = document.createElement('div');
-      item.className = 'fb-item';
-      const label = document.createElement('div');
-      label.className = 'fb-item-label';
-      const labelText = document.createElement('span');
-      labelText.textContent = note.label;
-      const removeBtn = document.createElement('button');
-      removeBtn.type = 'button';
-      removeBtn.textContent = '✕';
-      removeBtn.addEventListener('click', () => {
-        fbNotes.splice(i, 1);
-        renderFbList();
-      });
-      label.appendChild(labelText);
-      label.appendChild(removeBtn);
-      const p = document.createElement('p');
-      p.textContent = note.text;
-      item.appendChild(label);
-      item.appendChild(p);
-      fbList.appendChild(item);
-    });
-  }
-
-  function openFbForm(label){
-    fbPendingLabel = label;
-    fbFormLabel.textContent = label;
-    fbTextarea.value = '';
-    fbForm.classList.add('open');
-    fbTextarea.focus();
-  }
-  function closeFbForm(){
-    fbForm.classList.remove('open');
-    fbPendingLabel = null;
-  }
-
-  fbToggle.addEventListener('click', () => {
-    fbActive = !fbActive;
-    document.body.classList.toggle('fb-mode', fbActive);
-    fbToggle.classList.toggle('active', fbActive);
-    fbToggle.textContent = fbActive ? '💬 Feedback Mode: On' : '💬 Feedback Mode: Off';
-    fbPanel.classList.toggle('open', fbActive);
-    if(!fbActive) closeFbForm();
-  });
-
-  fbPanelClose.addEventListener('click', () => {
-    fbPanel.classList.remove('open');
-  });
-
-  document.addEventListener('click', (e) => {
-    if(!fbActive) return;
-    // Ignore clicks on the feedback UI itself
-    if(e.target.closest('#fbForm') || e.target.closest('#fbPanel') || e.target.closest('#fbToggle')) return;
-
-    const target = e.target.closest('[data-fb-label]');
-    if(!target) return;
-
-    e.preventDefault();
-    e.stopPropagation();
-    openFbForm(target.getAttribute('data-fb-label'));
-  }, true);
-
-  fbCancel.addEventListener('click', closeFbForm);
-
-  fbSave.addEventListener('click', () => {
-    const text = fbTextarea.value.trim();
-    if(text && fbPendingLabel){
-      fbNotes.push({ label: fbPendingLabel, text });
-      renderFbList();
-    }
-    closeFbForm();
-  });
-
-  fbCopyBtn.addEventListener('click', () => {
-    if(!fbNotes.length){
-      fbCopyBtn.textContent = 'No feedback yet';
-      setTimeout(() => { fbCopyBtn.textContent = 'Copy all feedback'; }, 1600);
-      return;
-    }
-    const formatted = fbNotes.map(n => `${n.label}: ${n.text}`).join('\n\n');
-
-    // Always show the fallback box so copying works even when the
-    // Clipboard API is blocked (common in sandboxed previews).
-    fbCopyText.value = formatted;
-    fbCopyText.style.display = 'block';
-    fbCopyHint.style.display = 'block';
-    fbCopyText.focus();
-    fbCopyText.select();
-
-    // Best-effort: try the Clipboard API too, in case it's available.
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(formatted).then(() => {
-        fbCopyBtn.textContent = 'Copied! (or select the box below)';
-        setTimeout(() => { fbCopyBtn.textContent = 'Copy all feedback'; }, 2200);
-      }).catch(() => {
-        fbCopyBtn.textContent = 'Select the box below and copy';
-        setTimeout(() => { fbCopyBtn.textContent = 'Copy all feedback'; }, 2200);
-      });
-    } else {
-      fbCopyBtn.textContent = 'Select the box below and copy';
-      setTimeout(() => { fbCopyBtn.textContent = 'Copy all feedback'; }, 2200);
-    }
-  });
 </script>
 
 </body>
