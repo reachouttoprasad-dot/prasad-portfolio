@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design &amp; Illustrations — Prasad Nagendra</title>
+<meta name="description" content="Design and illustration work by Prasad Nagendra — graphic novels, comics, infographics, brochures, flyers, standees and posters for NGOs, foundations and government programmes.">
+<link rel="canonical" href="https://prasadnagendra.com/design-illustrations.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prasad Nagendra">
+<meta property="og:title" content="Design &amp; Illustrations — Prasad Nagendra">
+<meta property="og:description" content="Graphic novels, comics, infographics, brochures, flyers, standees and posters for NGOs, foundations and government programmes — by Prasad Nagendra.">
+<meta property="og:url" content="https://prasadnagendra.com/design-illustrations.html">
+<meta property="og:image" content="https://prasadnagendra.com/photos/books/gudiya/cover.webp">
+<meta property="og:image:alt" content="Cover of Har Ghar Ki Gudiya, a graphic novel">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Design &amp; Illustrations — Prasad Nagendra">
+<meta name="twitter:description" content="Graphic novels, comics, infographics, brochures, flyers, standees and posters for NGOs, foundations and government programmes — by Prasad Nagendra.">
+<meta name="twitter:image" content="https://prasadnagendra.com/photos/books/gudiya/cover.webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg: #fbf3e4;
+    --bg-raised: #f1e2c7;
+    --ink: #2a2016;
+    --ink-dim: #7a6b54;
+    --line: #e3d2ac;
+    --moss: #2f6e62;
+    --moss-bright: #3f8b7c;
+    --ochre: #c9932e;
+    --ochre-bright: #dda63f;
+    --hero-light: #fbf3e4;
+    --hero-light-dim: rgba(251,243,228,0.82);
+    --serif: 'Space Grotesk', sans-serif;
+    --sans: 'Inter', sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+    --nav-serif: 'Cormorant Garamond', serif;
+    --plex-mono: 'IBM Plex Mono', monospace;
+  }
+
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-weight:300;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; }
+  }
+  a{ color:inherit; text-decoration:none; }
+  button{ font:inherit; color:inherit; }
+  img{ display:block; max-width:100%; }
+  ::selection{ background:var(--ochre); color:var(--bg); }
+  :focus-visible{ outline: 2px solid var(--ochre-bright); outline-offset: 3px; }
+
+  .wrap{
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 clamp(20px, 5vw, 72px);
+  }
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--moss-bright);
+  }
+
+  /* ---------- nav ---------- */
+  header.site-nav{
+    position:absolute;
+    top:0; left:0; right:0;
+    z-index:50;
+    padding: 22px 0;
+    background: transparent;
+  }
+  header.site-nav .wrap{
+    display:grid;
+    grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+    align-items:center;
+    column-gap:16px;
+  }
+  .nav-links{
+    display:flex;
+    gap: clamp(14px, 2.4vw, 32px);
+    list-style:none;
+    white-space:nowrap;
+  }
+  .nav-links.left{ justify-content:flex-start; }
+  .nav-links.right{ justify-content:flex-end; }
+  .nav-links a{
+    font-family:var(--nav-serif);
+    font-size:clamp(17px, 1.55vw, 22px);
+    font-weight:500;
+    letter-spacing:0.02em;
+    color:var(--ink-dim);
+    padding-bottom:2px;
+    border-bottom:1px solid transparent;
+    transition:color 0.3s ease, border-color 0.3s ease;
+  }
+  .nav-links a:hover{ color:var(--moss); border-color: var(--moss); }
+  .nav-links a.current{ color:var(--moss); border-color: var(--moss); }
+  .nav-mark{
+    font-family:var(--nav-serif);
+    font-size:clamp(34px, 3.4vw, 50px);
+    font-weight:600;
+    letter-spacing:0.01em;
+    color:var(--ink);
+    transition:color 0.3s ease;
+    white-space:nowrap;
+  }
+  .nav-mark:hover{ color:var(--moss); }
+
+  .nav-toggle{
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:flex-end;
+    gap:5px;
+    width:40px; height:40px;
+    background:transparent;
+    border:none;
+    cursor:pointer;
+    padding:8px;
+    z-index:60;
+  }
+  .nav-toggle span{
+    display:block;
+    width:100%;
+    height:2px;
+    background:var(--ink);
+    border-radius:2px;
+    transition: transform 0.3s ease, opacity 0.3s ease, background 0.3s ease;
+  }
+  .nav-toggle.open span{ background:var(--hero-light); }
+  .nav-toggle.open span:nth-child(1){ transform: translateY(7px) rotate(45deg); }
+  .nav-toggle.open span:nth-child(2){ opacity:0; }
+  .nav-toggle.open span:nth-child(3){ transform: translateY(-7px) rotate(-45deg); }
+
+  .mobile-menu{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:55;
+    flex-direction:column;
+    justify-content:center;
+    background: linear-gradient(160deg, #1e160e, #0f0a06);
+    padding: 32px clamp(24px, 8vw, 80px);
+  }
+  .mobile-menu.open{ display:flex; }
+  .mobile-menu-links{ display:flex; flex-direction:column; }
+  .mobile-menu a{
+    display:flex;
+    align-items:baseline;
+    gap:16px;
+    padding: 14px 0;
+    border-bottom:1px solid rgba(251,243,228,0.12);
+    opacity:0;
+    transform:translateY(18px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+  }
+  .mobile-menu.open a{ opacity:1; transform:translateY(0); }
+  .mobile-menu.open a:nth-child(1){ transition-delay:0.05s; }
+  .mobile-menu.open a:nth-child(2){ transition-delay:0.1s; }
+  .mobile-menu.open a:nth-child(3){ transition-delay:0.15s; }
+  .mobile-menu.open a:nth-child(4){ transition-delay:0.2s; }
+  .mobile-menu.open a:nth-child(5){ transition-delay:0.25s; }
+  .mobile-menu .menu-num{
+    font-family:var(--mono);
+    font-size:0.85rem;
+    letter-spacing:0.04em;
+    color:var(--ochre-bright);
+  }
+  .mobile-menu .menu-label{
+    font-family:var(--nav-serif);
+    font-size:clamp(1.9rem, 9.5vw, 3.2rem);
+    font-weight:600;
+    color:var(--hero-light);
+    line-height:1.05;
+  }
+  .mobile-menu-footer{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    margin-top: clamp(28px, 7vh, 52px);
+    opacity:0;
+    transition: opacity 0.5s ease 0.3s;
+  }
+  .mobile-menu.open .mobile-menu-footer{ opacity:1; }
+  .mobile-menu-footer .coord{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    color:var(--hero-light-dim);
+  }
+
+  @media (max-width: 1180px){
+    header.site-nav .wrap{ display:flex; justify-content:space-between; }
+    .nav-links{ display:none; }
+    .nav-mark{ font-size:22px; }
+    .nav-toggle{ display:flex; }
+  }
+
+  /* ---------- page intro ---------- */
+  .page-hero{
+    padding: clamp(130px, 18vw, 210px) 0 clamp(8px, 2vw, 16px);
+  }
+  .page-hero h1{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(2.2rem, 6vw, 4.4rem);
+    letter-spacing:-0.01em;
+    line-height:1.05;
+    margin-top:16px;
+  }
+  .page-hero p{
+    margin-top:20px;
+    max-width:58ch;
+    font-family:var(--plex-mono);
+    font-size:clamp(0.9rem, 1.4vw, 1.05rem);
+    line-height:1.7;
+    color:var(--ink-dim);
+  }
+
+  .reveal{
+    opacity:0;
+    transform:translateY(24px);
+    transition: opacity 0.8s cubic-bezier(.16,.84,.44,1), transform 0.8s cubic-bezier(.16,.84,.44,1);
+  }
+  .reveal.is-visible{ opacity:1; transform:translateY(0); }
+
+  /* ---------- the two segments ---------- */
+  .segments{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap: clamp(14px, 2vw, 28px);
+    padding: clamp(32px, 5vw, 56px) 0 clamp(40px, 6vw, 72px);
+  }
+  .segment{
+    position:relative;
+    display:block;
+    width:100%;
+    text-align:left;
+    cursor:pointer;
+    background:var(--bg-raised);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding: clamp(20px, 2.6vw, 34px);
+    overflow:hidden;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+  }
+  .segment:hover{ transform:translateY(-3px); box-shadow:0 14px 34px rgba(42,32,22,0.12); }
+  .segment[aria-pressed="true"]{ border-color:var(--moss); box-shadow: inset 0 0 0 1px var(--moss); }
+  .segment-art{
+    display:block;
+    position:relative;
+    height: clamp(180px, 22vw, 270px);
+    margin-bottom: 26px;
+  }
+  .segment-art img{
+    position:absolute;
+    bottom:0;
+    height:100%;
+    width:auto;
+    border-radius:10px;
+    box-shadow:0 10px 28px rgba(42,32,22,0.28);
+    transition: transform 0.6s cubic-bezier(.16,.84,.44,1);
+  }
+  .segment-art img:nth-child(1){ left:4%; height:92%; transform:rotate(-6deg); }
+  .segment-art img:nth-child(2){ left:50%; transform:translateX(-50%); z-index:2; }
+  .segment-art img:nth-child(3){ right:4%; height:92%; transform:rotate(6deg); }
+  .segment:hover .segment-art img:nth-child(1){ transform:rotate(-9deg) translateY(-6px); }
+  .segment:hover .segment-art img:nth-child(2){ transform:translateX(-50%) translateY(-10px); }
+  .segment:hover .segment-art img:nth-child(3){ transform:rotate(9deg) translateY(-6px); }
+  .segment-row{
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:16px;
+  }
+  .segment-num{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    color:var(--moss-bright);
+    display:block;
+    margin-bottom:8px;
+  }
+  .segment h2{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(1.7rem, 3.4vw, 2.6rem);
+    letter-spacing:-0.01em;
+    line-height:1.05;
+  }
+  .segment-count{
+    display:block;
+    margin-top:8px;
+    font-family:var(--plex-mono);
+    font-size:0.82rem;
+    color:var(--ink-dim);
+  }
+  .segment-go{
+    flex:none;
+    width:48px; height:48px;
+    border-radius:50%;
+    background:var(--ink);
+    color:var(--bg);
+    display:flex; align-items:center; justify-content:center;
+    font-size:1.2rem;
+    transition: background 0.3s ease, transform 0.3s ease;
+  }
+  .segment:hover .segment-go, .segment[aria-pressed="true"] .segment-go{ background:var(--moss); transform:translateY(3px); }
+
+  @media (max-width: 760px){
+    .segments{ grid-template-columns:1fr; }
+  }
+
+  /* ---------- work sections ---------- */
+  .view-section{
+    display:none;
+    padding: clamp(24px, 4vw, 40px) 0 clamp(64px, 9vw, 110px);
+    border-top:1px solid var(--line);
+    scroll-margin-top: 12px;
+  }
+  .view-section.active{ display:block; }
+  .category-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:24px;
+    margin: clamp(28px, 4vw, 44px) 0 clamp(28px, 4vw, 48px);
+    flex-wrap:wrap;
+  }
+  .category-head h2{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(1.8rem, 3.8vw, 2.8rem);
+    letter-spacing:-0.01em;
+  }
+  .category-head .lede{
+    max-width:46ch;
+    color:var(--ink-dim);
+    font-size:0.92rem;
+    line-height:1.65;
+  }
+
+  .work-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: clamp(22px, 3vw, 40px) clamp(14px, 2vw, 28px);
+    align-items:start;
+  }
+  .work{ min-width:0; }
+  .work.wide{ grid-column: span 2; }
+  .work-btn{
+    display:block;
+    width:100%;
+    text-align:left;
+    background:none;
+    border:none;
+    cursor:pointer;
+    padding:0;
+  }
+  .work-cover{
+    position:relative;
+    display:block;
+    aspect-ratio: 5 / 7;
+    border-radius:14px;
+    overflow:hidden;
+    background:var(--bg-raised);
+    box-shadow: 0 6px 22px rgba(42,32,22,0.14);
+    transition: transform 0.5s cubic-bezier(.16,.84,.44,1), box-shadow 0.5s ease;
+  }
+  .work.wide .work-cover{ aspect-ratio: 8 / 3; }
+  .work.wide.contain .work-cover img{ object-fit:cover; padding:0; }
+  .work-cover img{
+    width:100%; height:100%;
+    object-fit:cover;
+    transition: transform 0.7s cubic-bezier(.16,.84,.44,1);
+  }
+  .work.contain .work-cover img{ object-fit:contain; padding:10px; }
+  .work-btn:hover .work-cover{ transform:translateY(-4px); box-shadow:0 16px 36px rgba(42,32,22,0.2); }
+  .work.book .work-cover::before{
+    /* spine shadow so covers read as books */
+    content:'';
+    position:absolute; left:0; top:0; bottom:0; width:9%;
+    z-index:2;
+    background: linear-gradient(to right, rgba(0,0,0,0.28), rgba(0,0,0,0.06) 55%, rgba(0,0,0,0));
+    pointer-events:none;
+  }
+  .work-badge{
+    position:absolute;
+    left:12px; bottom:12px;
+    z-index:3;
+    font-family:var(--mono);
+    font-size:0.66rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    background:rgba(251,243,228,0.94);
+    color:var(--ink);
+    padding:7px 12px;
+    border-radius:999px;
+  }
+  .work-badge{ white-space:nowrap; }
+  .work-credit{
+    display:block;
+    margin-top:9px;
+    font-family:var(--plex-mono);
+    font-size:0.74rem;
+    line-height:1.6;
+    color:var(--moss);
+  }
+  .work-credit span{ display:block; }
+  .work-desc{
+    display:block;
+    margin-top:8px;
+    font-size:0.84rem;
+    line-height:1.6;
+    color:var(--ink-dim);
+  }
+  .work-title{
+    display:block;
+    margin-top:14px;
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:1.08rem;
+    line-height:1.3;
+  }
+  .work-meta{
+    display:block;
+    margin-top:4px;
+    font-family:var(--plex-mono);
+    font-size:0.76rem;
+    line-height:1.55;
+    color:var(--ink-dim);
+  }
+  @media (max-width: 560px){
+    .work-grid{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .work.wide{ grid-column: span 2; }
+    .work-title{ font-size:0.95rem; }
+    .work-badge .pg{ display:none; }
+  }
+
+  /* ---------- flipbook viewer ---------- */
+  .flip-modal{
+    position:fixed;
+    inset:0;
+    z-index:300;
+    display:none;
+    flex-direction:column;
+    background: radial-gradient(ellipse at center, #2c2218 0%, #130d08 85%);
+    color:var(--hero-light);
+  }
+  .flip-modal.open{ display:flex; }
+  .flip-top{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding: 14px clamp(14px, 3vw, 28px);
+  }
+  .flip-title{
+    font-family:var(--serif);
+    font-size:1rem;
+    font-weight:500;
+    min-width:0;
+    overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  }
+  .flip-title small{
+    display:block;
+    font-family:var(--mono);
+    font-size:0.66rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--hero-light-dim);
+    margin-top:2px;
+  }
+  .flip-actions{ display:flex; gap:8px; flex:none; }
+  .flip-btn{
+    background:rgba(255,255,255,0.1);
+    border:none;
+    color:#fff;
+    cursor:pointer;
+    border-radius:999px;
+    height:42px;
+    padding:0 18px;
+    font-family:var(--mono);
+    font-size:0.7rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    display:inline-flex; align-items:center; justify-content:center;
+    transition: background 0.2s ease, opacity 0.2s ease;
+  }
+  .flip-btn:hover{ background:rgba(255,255,255,0.22); }
+  .flip-btn:disabled{ opacity:0.3; cursor:default; background:rgba(255,255,255,0.1); }
+  .flip-btn.round{ width:42px; padding:0; font-size:1.1rem; letter-spacing:0; }
+  .flip-stage{
+    flex:1;
+    min-height:0;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    perspective: 2800px;
+    overflow:hidden;
+    touch-action: pan-y pinch-zoom;
+    user-select:none; -webkit-user-select:none;
+  }
+  .flip-book{
+    position:relative;
+    transform-style:preserve-3d;
+    transition: transform 0.75s cubic-bezier(.4,.1,.2,1);
+  }
+  .sheet{
+    position:absolute;
+    top:0;
+    transform-origin:left center;
+    transform-style:preserve-3d;
+    transition: transform 0.95s cubic-bezier(.45,.05,.25,1);
+    will-change: transform;
+  }
+  .face{
+    position:absolute;
+    inset:0;
+    overflow:hidden;
+    background:#fffdf8;
+    backface-visibility:hidden;
+    -webkit-backface-visibility:hidden;
+  }
+  /* only the pages you can actually see (and the one turning) cast a shadow — stacked sheets would otherwise leave hard black edges */
+  .face.top, .sheet[data-turning] .face{ box-shadow: 0 10px 34px rgba(0,0,0,0.45); }
+  .face img{
+    width:100%; height:100%;
+    object-fit:cover;
+    display:block;
+    -webkit-user-drag:none;
+    pointer-events:none;
+  }
+  .face.front{ border-radius:0 8px 8px 0; }
+  .face.back{ transform:rotateY(180deg); border-radius:8px 0 0 8px; }
+  .flip-book.single .face.front{ border-radius:8px; }
+  .face.front::after, .face.back::after{
+    content:'';
+    position:absolute; inset:0;
+    pointer-events:none;
+  }
+  .face.front::after{ background:linear-gradient(to right, rgba(0,0,0,0.24), rgba(0,0,0,0) 7%); }
+  .face.back::after{ background:linear-gradient(to left, rgba(0,0,0,0.24), rgba(0,0,0,0) 7%); }
+  .flip-bottom{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:16px;
+    padding: 12px 16px calc(16px + env(safe-area-inset-bottom));
+  }
+  @media (max-width: 640px){
+    #flipFull{ display:none !important; }
+    .flip-btn{ padding:0 14px; }
+  }
+  .flip-count{
+    min-width:150px;
+    text-align:center;
+    font-family:var(--mono);
+    font-size:0.74rem;
+    letter-spacing:0.06em;
+    color:var(--hero-light-dim);
+  }
+  .flip-hint{
+    position:absolute;
+    left:50%; bottom:10px;
+    transform:translateX(-50%);
+    font-family:var(--mono);
+    font-size:0.66rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:rgba(251,243,228,0.55);
+    pointer-events:none;
+    transition: opacity 0.6s ease;
+    width:max-content;
+    max-width:92%;
+    text-align:center;
+  }
+
+  /* ---------- lightbox (single images + page zoom) ---------- */
+  #lightbox{
+    position:fixed;
+    inset:0;
+    z-index:400;
+    background:rgba(20,15,10,0.95);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding: 40px 20px;
+    overflow:hidden;
+  }
+  #lightbox.open{ display:flex; }
+  #lightbox img{
+    max-width:100%;
+    max-height:88vh;
+    width:auto;
+    margin:0 auto;
+    border-radius:12px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    transition: transform 0.35s cubic-bezier(.16,.84,.44,1);
+  }
+  @media (hover: hover) and (pointer: fine){
+    #lightbox img{ cursor: zoom-in; }
+    #lightbox img.zoomed{ cursor: zoom-out; }
+  }
+  #lightboxClose{
+    position:fixed;
+    top:24px; right:24px;
+    z-index:401;
+    border:none;
+    color:#fff;
+    font-size:1.4rem;
+    cursor:pointer;
+    width:44px; height:44px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.1);
+  }
+  #lightboxClose:hover{ background:rgba(255,255,255,0.2); }
+  .lightbox-nav{
+    position:fixed;
+    top:50%;
+    transform:translateY(-50%);
+    z-index:401;
+    background:rgba(255,255,255,0.1);
+    border:none;
+    color:#fff;
+    width:52px; height:52px;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:1.3rem;
+    font-family:var(--serif);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition: background 0.2s ease;
+  }
+  .lightbox-nav:hover{ background:rgba(255,255,255,0.2); }
+  #lightboxPrev{ left:16px; }
+  #lightboxNext{ right:16px; }
+  @media (max-width:640px){
+    .lightbox-nav{ width:42px; height:42px; font-size:1.1rem; }
+    #lightboxPrev{ left:6px; }
+    #lightboxNext{ right:6px; }
+  }
+  #lightboxCounter{
+    position:fixed;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:401;
+    font-family:var(--mono);
+    font-size:0.75rem;
+    letter-spacing:0.06em;
+    color:rgba(255,255,255,0.7);
+  }
+
+  /* ---------- footer ---------- */
+  footer{ padding: 32px 0 48px; }
+  footer .coord{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    color:var(--ink-dim);
+  }
+  footer a{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--ink-dim);
+    transition:color 0.3s ease;
+  }
+  footer a:hover{ color:var(--ink); }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Design & Illustrations — Prasad Nagendra",
+  "url": "https://prasadnagendra.com/design-illustrations.html",
+  "description": "Graphic novels, comics, infographics, brochures, flyers, standees and posters for NGOs, foundations and government programmes.",
+  "author": {
+    "@type": "Person",
+    "name": "B R Nagendra Prasad",
+    "alternateName": "Prasad Nagendra",
+    "url": "https://prasadnagendra.com/"
+  },
+  "hasPart": [
+    { "@type": "CreativeWork", "name": "Har Ghar Ki Gudiya", "creditText": "Conceptualisation & Story by Prasad Nagendra; Illustrations by Shamik Das", "creator": [{"@type": "Person", "name": "Prasad Nagendra"}, {"@type": "Person", "name": "Shamik Das"}], "description": "A graphic novel following Gudiya, a 12-year-old girl, to help readers understand child abuse, its consequences and the legal implications.", "genre": "Graphic novel", "inLanguage": "en", "image": "https://prasadnagendra.com/photos/books/gudiya/cover.webp" },
+    { "@type": "CreativeWork", "name": "A Day in the Life of Shakti", "creditText": "Conceptualisation & Story by Prasad Nagendra; Illustrations by Shamik Das", "creator": [{"@type": "Person", "name": "Prasad Nagendra"}, {"@type": "Person", "name": "Shamik Das"}], "description": "A graphic novel following a day in Shakti’s life, with notes on the legal implications and a call to involve the authorities early.", "genre": "Graphic novel", "inLanguage": "en", "image": "https://prasadnagendra.com/photos/books/shakti/cover.webp" },
+    { "@type": "CreativeWork", "name": "The Will to Rise: Shreya's Story", "creditText": "Story & Conceptualisation by Prasad Nagendra; Art & Design by Archit Goyal", "creator": [{"@type": "Person", "name": "Prasad Nagendra"}, {"@type": "Person", "name": "Archit Goyal"}], "description": "A comic book telling Shreya’s story: a journey from silence to strength, from survival to selfhood.", "genre": "Comic book", "inLanguage": "en", "image": "https://prasadnagendra.com/photos/books/shreya/cover.webp" },
+    { "@type": "CreativeWork", "name": "Adhikar Project", "creditText": "Illustrations & Design by Prasad Nagendra", "creator": [{"@type": "Person", "name": "Prasad Nagendra"}], "description": "An illustrated guide, in Gujarati, to government schemes: who is eligible, the benefits, and the documents needed.", "genre": "Illustrated guide", "inLanguage": "gu", "image": "https://prasadnagendra.com/photos/books/adhikar/cover.webp" },
+    { "@type": "CreativeWork", "name": "Beti Hai", "creditText": "Concept by Prasad Nagendra; Artwork by Surya Stalin", "creator": [{"@type": "Person", "name": "Prasad Nagendra"}, {"@type": "Person", "name": "Surya Stalin"}], "description": "A Hindi illustration: “Beti hai behti nadi ki tarah”. A daughter, like a river, spreads prosperity wherever she goes.", "genre": "Illustration", "inLanguage": "hi", "image": "https://prasadnagendra.com/photos/design/beti-hai.webp" },
+    { "@type": "CreativeWork", "name": "Prakruthi brochure", "creditText": "Content & Concept by Prasad Nagendra; Design by Archit Goyal", "creator": [{"@type": "Person", "name": "Prasad Nagendra"}, {"@type": "Person", "name": "Archit Goyal"}], "description": "A brochure introducing Prakruthi: its vision, mission and notable past work for children and girls.", "genre": "Brochure", "image": "https://prasadnagendra.com/photos/books/prakruthi/cover.webp" },
+    { "@type": "CreativeWork", "name": "Suraksha Samiti pamphlet", "creditText": "Content & Concept by Prasad Nagendra & Vaibhav Bhakare; Design by Shrutika Bhajni", "creator": [{"@type": "Person", "name": "Prasad Nagendra"}, {"@type": "Person", "name": "Vaibhav Bhakare"}, {"@type": "Person", "name": "Shrutika Bhajni"}], "description": "A Marathi pamphlet for Nagpur’s Suraksha Samiti, a citizens’ group for the safety of women and children, explaining how to report crimes.", "genre": "Pamphlet", "inLanguage": "mr", "image": "https://prasadnagendra.com/photos/books/ss-pamphlet/cover.webp" },
+    { "@type": "CreativeWork", "name": "Adhikar Project flyer — online schemes", "creditText": "Design & Artwork by Prasad Nagendra", "creator": [{"@type": "Person", "name": "Prasad Nagendra"}], "description": "A two-page Gujarati flyer on the online schemes covered by the Adhikar Project, with the benefits and documents needed for each.", "genre": "Flyer", "inLanguage": "gu", "image": "https://prasadnagendra.com/photos/books/flyer-online/cover.webp" },
+    { "@type": "CreativeWork", "name": "Adhikar Project flyer — offline schemes", "creditText": "Design & Artwork by Prasad Nagendra", "creator": [{"@type": "Person", "name": "Prasad Nagendra"}], "description": "A two-page Gujarati flyer on the offline schemes covered by the Adhikar Project, with the benefits and documents needed for each.", "genre": "Flyer", "inLanguage": "gu", "image": "https://prasadnagendra.com/photos/books/flyer-offline/cover.webp" },
+    { "@type": "CreativeWork", "name": "Adhikar Project standee — online schemes", "creditText": "Design & Artwork by Prasad Nagendra", "creator": [{"@type": "Person", "name": "Prasad Nagendra"}], "description": "A Gujarati standee listing the online schemes covered by the Adhikar Project.", "genre": "Standee", "inLanguage": "gu", "image": "https://prasadnagendra.com/photos/design/standee-online.webp" },
+    { "@type": "CreativeWork", "name": "Adhikar Project standee — offline schemes", "creditText": "Design & Artwork by Prasad Nagendra", "creator": [{"@type": "Person", "name": "Prasad Nagendra"}], "description": "A Gujarati standee listing the offline schemes covered by the Adhikar Project.", "genre": "Standee", "inLanguage": "gu", "image": "https://prasadnagendra.com/photos/design/standee-offline.webp" },
+    { "@type": "CreativeWork", "name": "Mana Vooru – Mana Anganwadi (Kalajatha) poster", "creditText": "Design by Prasad Nagendra", "creator": [{"@type": "Person", "name": "Prasad Nagendra"}], "description": "A Telugu poster for the “Mana Vooru – Mana Anganwadi” Kalajatha campaign, with CRY, Reliance Foundation and the Government of Telangana’s Women Development & Child Welfare department.", "genre": "Poster", "inLanguage": "te", "image": "https://prasadnagendra.com/photos/design/cry-poster.webp" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="wrap">
+    <ul class="nav-links left">
+      <li><a href="index.html#work">Films</a></li>
+      <li><a href="photography.html">Photography</a></li>
+    </ul>
+    <a href="index.html" class="nav-mark">Prasad Nagendra</a>
+    <ul class="nav-links right">
+      <li><a href="design-illustrations.html" class="current">Design &amp; Illustrations</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <button id="navToggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="mobile-menu">
+    <div class="mobile-menu-links">
+      <a href="index.html#work"><span class="menu-num">01</span><span class="menu-label">Films</span></a>
+      <a href="photography.html"><span class="menu-num">02</span><span class="menu-label">Photography</span></a>
+      <a href="design-illustrations.html"><span class="menu-num">03</span><span class="menu-label">Design &amp; Illustrations</span></a>
+      <a href="index.html#about"><span class="menu-num">04</span><span class="menu-label">About</span></a>
+      <a href="index.html#contact"><span class="menu-num">05</span><span class="menu-label">Contact</span></a>
+    </div>
+    <div class="mobile-menu-footer">
+      <span class="coord">Bengaluru, India</span>
+      <span class="coord">reachouttoprasad@gmail.com</span>
+    </div>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="wrap reveal">
+    <span class="eyebrow">Portfolio</span>
+    <h1>Design &amp; Illustrations</h1>
+    <p>Graphic novels, comics, infographics and campaign design — visual storytelling made for social-impact work. Choose a segment below.</p>
+  </div>
+</section>
+
+<!-- ============ THE TWO SEGMENTS ============ -->
+<div class="wrap">
+  <div class="segments">
+    <button type="button" class="segment reveal" data-view="illustrations" aria-pressed="false" aria-controls="illustrations">
+      <span class="segment-art" aria-hidden="true">
+        <img src="photos/books/gudiya/cover.webp" alt="">
+        <img src="photos/books/shakti/cover.webp" alt="">
+        <img src="photos/books/shreya/cover.webp" alt="">
+      </span>
+      <span class="segment-row">
+        <span>
+          <span class="segment-num">01</span>
+          <h2>Illustrations</h2>
+          <span class="segment-count">Graphic novels, comics &amp; illustrated stories · 5 works</span>
+        </span>
+        <span class="segment-go" aria-hidden="true">↓</span>
+      </span>
+    </button>
+
+    <button type="button" class="segment reveal" data-view="designs" aria-pressed="false" aria-controls="designs">
+      <span class="segment-art" aria-hidden="true">
+        <img src="photos/books/prakruthi/cover.webp" alt="">
+        <img src="photos/design/standee-online.webp" alt="">
+        <img src="photos/books/ss-pamphlet/cover.webp" alt="">
+      </span>
+      <span class="segment-row">
+        <span>
+          <span class="segment-num">02</span>
+          <h2>Designs</h2>
+          <span class="segment-count">Brochures, flyers, standees &amp; posters · 7 works</span>
+        </span>
+        <span class="segment-go" aria-hidden="true">↓</span>
+      </span>
+    </button>
+  </div>
+</div>
+
+<!-- ============ ILLUSTRATIONS ============ -->
+<section class="view-section" id="illustrations" aria-label="Illustrations">
+  <div class="wrap">
+    <div class="category-head">
+      <h2>Illustrations</h2>
+      <p class="lede">Open any book and turn its pages — click or swipe, or use the arrow keys.</p>
+    </div>
+    <div class="work-grid">
+      <article class="work book reveal">
+        <button type="button" class="work-btn" data-book="gudiya" aria-label="Open Har Ghar Ki Gudiya as a book">
+          <span class="work-cover"><img src="photos/books/gudiya/cover.webp" alt="Cover of Har Ghar Ki Gudiya graphic novel" loading="lazy" width="700" height="988"><span class="work-badge">Open book<span class="pg"> · 24 pages</span></span></span>
+          <span class="work-title">Har Ghar Ki Gudiya</span>
+          <span class="work-meta">Graphic novel · Prakruthi · English</span>
+          <span class="work-credit"><span>Conceptualisation &amp; Story by Prasad Nagendra</span><span>Illustrations by Shamik Das</span></span>
+          <span class="work-desc">A graphic novel following Gudiya, a 12-year-old girl, to help readers understand child abuse, its consequences and the legal implications.</span>
+        </button>
+      </article>
+      <article class="work book reveal">
+        <button type="button" class="work-btn" data-book="shakti" aria-label="Open A Day in the Life of Shakti as a book">
+          <span class="work-cover"><img src="photos/books/shakti/cover.webp" alt="Cover of A Day in the Life of Shakti graphic novel" loading="lazy" width="700" height="990"><span class="work-badge">Open book<span class="pg"> · 17 pages</span></span></span>
+          <span class="work-title">A Day in the Life of Shakti</span>
+          <span class="work-meta">Graphic novel · English</span>
+          <span class="work-credit"><span>Conceptualisation &amp; Story by Prasad Nagendra</span><span>Illustrations by Shamik Das</span></span>
+          <span class="work-desc">A graphic novel following a day in Shakti’s life, with notes on the legal implications and a call to involve the authorities early.</span>
+        </button>
+      </article>
+      <article class="work book reveal">
+        <button type="button" class="work-btn" data-book="shreya" aria-label="Open The Will to Rise: Shreya's Story as a book">
+          <span class="work-cover"><img src="photos/books/shreya/cover.webp" alt="Cover of The Will to Rise: Shreya's Story comic book" loading="lazy" width="700" height="990"><span class="work-badge">Open book<span class="pg"> · 8 pages</span></span></span>
+          <span class="work-title">The Will to Rise: Shreya’s Story</span>
+          <span class="work-meta">Comic book · English</span>
+          <span class="work-credit"><span>Story &amp; Conceptualisation by Prasad Nagendra</span><span>Art &amp; Design by Archit Goyal</span></span>
+          <span class="work-desc">A comic book telling Shreya’s story: a journey from silence to strength, from survival to selfhood.</span>
+        </button>
+      </article>
+      <article class="work book reveal">
+        <button type="button" class="work-btn" data-book="adhikar" aria-label="Open Adhikar Project as a book">
+          <span class="work-cover"><img src="photos/books/adhikar/cover.webp" alt="Cover of the Adhikar Project illustrated guide" loading="lazy" width="700" height="990"><span class="work-badge">Open book<span class="pg"> · 16 pages</span></span></span>
+          <span class="work-title">Adhikar Project</span>
+          <span class="work-meta">Illustrated guide · Atul Foundation · Gujarati</span>
+          <span class="work-credit"><span>Illustrations &amp; Design by Prasad Nagendra</span></span>
+          <span class="work-desc">An illustrated guide, in Gujarati, to government schemes: who is eligible, the benefits, and the documents needed.</span>
+        </button>
+      </article>
+      <article class="work contain reveal" data-single="illustrations">
+        <button type="button" class="work-btn" data-single-src="photos/design/beti-hai.webp" data-single-alt="Beti Hai — illustration of a girl whose long hair flows into a river" aria-label="View Beti Hai illustration">
+          <span class="work-cover"><img src="photos/design/beti-hai.webp" alt="Beti Hai — illustration of a girl whose long hair flows into a river" loading="lazy" width="900" height="1600"><span class="work-badge">View</span></span>
+          <span class="work-title">Beti Hai</span>
+          <span class="work-meta">Illustration · Hindi</span>
+          <span class="work-credit"><span>Concept by Prasad Nagendra</span><span>Artwork by Surya Stalin</span></span>
+          <span class="work-desc">A Hindi illustration: “Beti hai behti nadi ki tarah”. A daughter, like a river, spreads prosperity wherever she goes.</span>
+        </button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DESIGNS ============ -->
+<section class="view-section" id="designs" aria-label="Designs">
+  <div class="wrap">
+    <div class="category-head">
+      <h2>Designs</h2>
+      <p class="lede">Brochures, pamphlets and flyers open as books; standees and posters open full screen.</p>
+    </div>
+    <div class="work-grid">
+      <article class="work book reveal">
+        <button type="button" class="work-btn" data-book="prakruthi" aria-label="Open the Prakruthi brochure as a book">
+          <span class="work-cover"><img src="photos/books/prakruthi/cover.webp" alt="Cover of the Prakruthi brochure: Building a world where all girls will be safe and free" loading="lazy" width="700" height="990"><span class="work-badge">Open book<span class="pg"> · 10 pages</span></span></span>
+          <span class="work-title">Prakruthi brochure</span>
+          <span class="work-meta">Brochure · Prakruthi</span>
+          <span class="work-credit"><span>Content &amp; Concept by Prasad Nagendra</span><span>Design by Archit Goyal</span></span>
+          <span class="work-desc">A brochure introducing Prakruthi: its vision, mission and notable past work for children and girls.</span>
+        </button>
+      </article>
+      <article class="work book reveal">
+        <button type="button" class="work-btn" data-book="ss-pamphlet" aria-label="Open the Suraksha Samiti pamphlet as a book">
+          <span class="work-cover"><img src="photos/books/ss-pamphlet/cover.webp" alt="Cover of the Suraksha Samiti pamphlet, in Marathi" loading="lazy" width="700" height="978"><span class="work-badge">Open book<span class="pg"> · 4 pages</span></span></span>
+          <span class="work-title">Suraksha Samiti pamphlet</span>
+          <span class="work-meta">Pamphlet · Nagpur · Marathi</span>
+          <span class="work-credit"><span>Content &amp; Concept by Prasad Nagendra &amp; Vaibhav Bhakare</span><span>Design by Shrutika Bhajni</span></span>
+          <span class="work-desc">A Marathi pamphlet for Nagpur’s Suraksha Samiti, a citizens’ group for the safety of women and children, explaining how to report crimes.</span>
+        </button>
+      </article>
+      <article class="work book reveal">
+        <button type="button" class="work-btn" data-book="flyer-online" aria-label="Open the Adhikar Project flyer for online schemes as a book">
+          <span class="work-cover"><img src="photos/books/flyer-online/cover.webp" alt="Adhikar Project flyer for online schemes, in Gujarati" loading="lazy" width="700" height="990"><span class="work-badge">Open book<span class="pg"> · 2 pages</span></span></span>
+          <span class="work-title">Adhikar Project flyer — online schemes</span>
+          <span class="work-meta">Flyer · Atul Foundation · Gujarati</span>
+          <span class="work-credit"><span>Design &amp; Artwork by Prasad Nagendra</span></span>
+          <span class="work-desc">A two-page Gujarati flyer on the online schemes covered by the Adhikar Project, with the benefits and documents needed for each.</span>
+        </button>
+      </article>
+      <article class="work book reveal">
+        <button type="button" class="work-btn" data-book="flyer-offline" aria-label="Open the Adhikar Project flyer for offline schemes as a book">
+          <span class="work-cover"><img src="photos/books/flyer-offline/cover.webp" alt="Adhikar Project flyer for offline schemes, in Gujarati" loading="lazy" width="700" height="990"><span class="work-badge">Open book<span class="pg"> · 2 pages</span></span></span>
+          <span class="work-title">Adhikar Project flyer — offline schemes</span>
+          <span class="work-meta">Flyer · Atul Foundation · Gujarati</span>
+          <span class="work-credit"><span>Design &amp; Artwork by Prasad Nagendra</span></span>
+          <span class="work-desc">A two-page Gujarati flyer on the offline schemes covered by the Adhikar Project, with the benefits and documents needed for each.</span>
+        </button>
+      </article>
+      <article class="work contain reveal" data-single="designs">
+        <button type="button" class="work-btn" data-single-src="photos/design/standee-online.webp" data-single-alt="Adhikar Project standee for online schemes, in Gujarati" aria-label="View the Adhikar Project standee for online schemes">
+          <span class="work-cover"><img src="photos/design/standee-online.webp" alt="Adhikar Project standee for online schemes, in Gujarati" loading="lazy" width="1000" height="2000"><span class="work-badge">View</span></span>
+          <span class="work-title">Adhikar Project standee — online schemes</span>
+          <span class="work-meta">Standee · Atul Foundation · Gujarati</span>
+          <span class="work-credit"><span>Design &amp; Artwork by Prasad Nagendra</span></span>
+          <span class="work-desc">A Gujarati standee listing the online schemes covered by the Adhikar Project.</span>
+        </button>
+      </article>
+      <article class="work contain reveal" data-single="designs">
+        <button type="button" class="work-btn" data-single-src="photos/design/standee-offline.webp" data-single-alt="Adhikar Project standee for offline schemes, in Gujarati" aria-label="View the Adhikar Project standee for offline schemes">
+          <span class="work-cover"><img src="photos/design/standee-offline.webp" alt="Adhikar Project standee for offline schemes, in Gujarati" loading="lazy" width="1000" height="2000"><span class="work-badge">View</span></span>
+          <span class="work-title">Adhikar Project standee — offline schemes</span>
+          <span class="work-meta">Standee · Atul Foundation · Gujarati</span>
+          <span class="work-credit"><span>Design &amp; Artwork by Prasad Nagendra</span></span>
+          <span class="work-desc">A Gujarati standee listing the offline schemes covered by the Adhikar Project.</span>
+        </button>
+      </article>
+      <article class="work wide contain reveal" data-single="designs">
+        <button type="button" class="work-btn" data-single-src="photos/design/cry-poster.webp" data-single-alt="Mana Vooru – Mana Anganwadi (Kalajatha) poster with Telugu text, CRY, Reliance Foundation and Government of Telangana logos" aria-label="View the Mana Vooru – Mana Anganwadi poster">
+          <span class="work-cover"><img src="photos/design/cry-poster.webp" alt="Mana Vooru – Mana Anganwadi (Kalajatha) poster with Telugu text, CRY, Reliance Foundation and Government of Telangana logos" loading="lazy" width="3200" height="1200"><span class="work-badge">View</span></span>
+          <span class="work-title">Mana Vooru – Mana Anganwadi (Kalajatha)</span>
+          <span class="work-meta">Poster · CRY · Reliance Foundation · Telugu</span>
+          <span class="work-credit"><span>Design by Prasad Nagendra</span></span>
+          <span class="work-desc">A Telugu poster for the “Mana Vooru – Mana Anganwadi” Kalajatha campaign, with CRY, Reliance Foundation and the Government of Telangana’s Women Development &amp; Child Welfare department.</span>
+        </button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;">
+    <span class="coord">© 2026 Prasad Nagendra — Built with care.</span>
+    <a href="index.html">Back to Films</a>
+  </div>
+</footer>
+
+<!-- Flipbook viewer -->
+<div id="flipModal" class="flip-modal" role="dialog" aria-modal="true" aria-label="Book viewer">
+  <div class="flip-top">
+    <div class="flip-title" id="flipTitle"></div>
+    <div class="flip-actions">
+      <button type="button" class="flip-btn" id="flipZoom">Zoom</button>
+      <button type="button" class="flip-btn" id="flipFull">Full screen</button>
+      <button type="button" class="flip-btn round" id="flipClose" aria-label="Close book">✕</button>
+    </div>
+  </div>
+  <div class="flip-stage" id="flipStage">
+    <div class="flip-book" id="flipBook"></div>
+    <div class="flip-hint" id="flipHint">Click, swipe or use ← → to turn pages</div>
+  </div>
+  <div class="flip-bottom">
+    <button type="button" class="flip-btn round" id="flipPrev" aria-label="Previous page">←</button>
+    <span class="flip-count" id="flipCount"></span>
+    <button type="button" class="flip-btn round" id="flipNext" aria-label="Next page">→</button>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox">
+  <button id="lightboxClose" aria-label="Close">✕</button>
+  <button class="lightbox-nav" id="lightboxPrev" aria-label="Previous image">←</button>
+  <img id="lightboxImg" src="" alt="">
+  <button class="lightbox-nav" id="lightboxNext" aria-label="Next image">→</button>
+  <div id="lightboxCounter"></div>
+</div>
+
+<script>
+  /* ---------- mobile menu ---------- */
+  const navToggle = document.getElementById('navToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  function setMenuOpen(isOpen){
+    mobileMenu.classList.toggle('open', isOpen);
+    navToggle.classList.toggle('open', isOpen);
+    navToggle.setAttribute('aria-expanded', isOpen);
+    navToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+  }
+  navToggle.addEventListener('click', () => setMenuOpen(!mobileMenu.classList.contains('open')));
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenuOpen(false)));
+
+  /* ---------- scroll reveal ---------- */
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  /* ---------- the two segments ---------- */
+  const segmentBtns = document.querySelectorAll('.segment');
+  const viewSections = document.querySelectorAll('.view-section');
+  function showView(name, scroll){
+    viewSections.forEach(s => s.classList.toggle('active', s.id === name));
+    segmentBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === name)));
+    try{ history.replaceState(null, '', '#' + name); }catch(e){}
+    if(scroll){
+      const target = document.getElementById(name);
+      requestAnimationFrame(() => target.scrollIntoView({ behavior:'smooth', block:'start' }));
+    }
+  }
+  segmentBtns.forEach(b => b.addEventListener('click', () => showView(b.dataset.view, true)));
+  (function initialView(){
+    const h = (location.hash || '').replace('#','');
+    if(h === 'illustrations' || h === 'designs'){ showView(h, true); }
+  })();
+  window.addEventListener('hashchange', () => {
+    const h = (location.hash || '').replace('#','');
+    if(h === 'illustrations' || h === 'designs'){ showView(h, true); }
+  });
+
+  /* ---------- lightbox (works on any list of {src, alt}) ---------- */
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCounter = document.getElementById('lightboxCounter');
+  let lbGroup = [];
+  let lbIndex = 0;
+  let isZoomed = false;
+  const isDesktopPointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  function resetZoom(){
+    isZoomed = false;
+    lightboxImg.classList.remove('zoomed');
+    lightboxImg.style.transform = '';
+    lightboxImg.style.transformOrigin = '';
+  }
+  function lbShow(){
+    const item = lbGroup[lbIndex];
+    lightboxImg.src = item.src;
+    lightboxImg.alt = item.alt || '';
+    lightboxCounter.textContent = lbGroup.length > 1 ? (lbIndex + 1) + ' / ' + lbGroup.length : '';
+    document.getElementById('lightboxPrev').style.display = lbGroup.length > 1 ? '' : 'none';
+    document.getElementById('lightboxNext').style.display = lbGroup.length > 1 ? '' : 'none';
+    resetZoom();
+  }
+  function openLightbox(group, index){
+    lbGroup = group; lbIndex = index;
+    lbShow();
+    lightbox.classList.add('open');
+  }
+  function closeLightbox(){
+    lightbox.classList.remove('open');
+    lightboxImg.src = '';
+    lbGroup = [];
+    resetZoom();
+  }
+  const lbNext = () => { lbIndex = (lbIndex + 1) % lbGroup.length; lbShow(); };
+  const lbPrev = () => { lbIndex = (lbIndex - 1 + lbGroup.length) % lbGroup.length; lbShow(); };
+  if(isDesktopPointer){
+    lightboxImg.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if(!isZoomed){
+        const rect = lightboxImg.getBoundingClientRect();
+        lightboxImg.style.transformOrigin = (((e.clientX - rect.left) / rect.width) * 100) + '% ' + (((e.clientY - rect.top) / rect.height) * 100) + '%';
+        lightboxImg.style.transform = 'scale(2.2)';
+        lightboxImg.classList.add('zoomed');
+        isZoomed = true;
+      } else { resetZoom(); }
+    });
+  }
+  document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+  document.getElementById('lightboxNext').addEventListener('click', (e) => { e.stopPropagation(); lbNext(); });
+  document.getElementById('lightboxPrev').addEventListener('click', (e) => { e.stopPropagation(); lbPrev(); });
+  lightbox.addEventListener('click', (e) => { if(e.target === lightbox) closeLightbox(); });
+  let lbTouchX = 0;
+  lightbox.addEventListener('touchstart', (e) => { lbTouchX = e.changedTouches[0].screenX; }, { passive:true });
+  lightbox.addEventListener('touchend', (e) => {
+    if(isZoomed || lbGroup.length < 2) return;
+    const dx = e.changedTouches[0].screenX - lbTouchX;
+    if(Math.abs(dx) > 50){ dx < 0 ? lbNext() : lbPrev(); }
+  });
+
+  // single-image works (standees, poster, illustration) — browse within the same section
+  document.querySelectorAll('.work-btn[data-single-src]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const section = btn.closest('.view-section');
+      const buttons = Array.from(section.querySelectorAll('.work-btn[data-single-src]'));
+      const group = buttons.map(b => ({ src: b.dataset.singleSrc, alt: b.dataset.singleAlt }));
+      openLightbox(group, buttons.indexOf(btn));
+    });
+  });
+
+  /* ---------- flipbook ---------- */
+  const BOOKS = {
+    'gudiya':        { title:'Har Ghar Ki Gudiya',                    sub:'Graphic novel',      pages:24 },
+    'shakti':        { title:'A Day in the Life of Shakti',           sub:'Graphic novel',      pages:17 },
+    'shreya':        { title:'The Will to Rise: Shreya’s Story',      sub:'Comic book',         pages:8  },
+    'adhikar':       { title:'Adhikar Project',                       sub:'Illustrated guide',  pages:16 },
+    'prakruthi':     { title:'Prakruthi brochure',                    sub:'Brochure',           pages:10 },
+    'ss-pamphlet':   { title:'Suraksha Samiti pamphlet',              sub:'Pamphlet',           pages:4  },
+    'flyer-online':  { title:'Adhikar Project flyer — online schemes',  sub:'Flyer',            pages:2  },
+    'flyer-offline': { title:'Adhikar Project flyer — offline schemes', sub:'Flyer',            pages:2  }
+  };
+
+  const flipModal = document.getElementById('flipModal');
+  const flipStage = document.getElementById('flipStage');
+  const flipBook = document.getElementById('flipBook');
+  const flipTitle = document.getElementById('flipTitle');
+  const flipCount = document.getElementById('flipCount');
+  const flipPrev = document.getElementById('flipPrev');
+  const flipNext = document.getElementById('flipNext');
+  const flipHint = document.getElementById('flipHint');
+  const flipFull = document.getElementById('flipFull');
+  const flipZoom = document.getElementById('flipZoom');
+
+  let fb = null;          // current book state
+  let lastTrigger = null; // element to refocus on close
+
+  function pad(n){ return String(n).padStart(2, '0'); }
+  function pageSrc(slug, n){ return 'photos/books/' + slug + '/p' + pad(n) + '.webp'; }
+
+  function fbLayout(){
+    // returns { mode, W, H }
+    const vw = flipStage.clientWidth;
+    const vh = flipStage.clientHeight;
+    const availH = Math.max(200, vh - 24);
+    const availW = Math.max(200, vw - 24);
+    const ratio = fb.ratio;
+    let mode = 'spread';
+    let H = Math.min(availH, availW / (2 * ratio));
+    if(vw < 760 || H < 360){
+      mode = 'single';
+      H = Math.min(availH, availW / ratio);
+    }
+    return { mode, H: Math.floor(H), W: Math.floor(H * ratio) };
+  }
+
+  function fbBuild(startPage){
+    const { mode, W, H } = fbLayout();
+    const N = fb.pages;
+    fb.mode = mode; fb.W = W; fb.H = H;
+    fb.per = mode === 'spread' ? 2 : 1;
+    fb.S = Math.ceil(N / fb.per);
+    // furthest "flipped count" allowed
+    if(mode === 'spread'){
+      fb.maxF = (N % 2 === 0) ? fb.S : fb.S - 1;
+    } else {
+      fb.maxF = fb.S - 1;
+    }
+    fb.sheets = [];
+    flipBook.innerHTML = '';
+    flipBook.className = 'flip-book' + (mode === 'single' ? ' single' : '');
+    flipBook.style.width = (fb.per * W) + 'px';
+    flipBook.style.height = H + 'px';
+    for(let k = 0; k < fb.S; k++){
+      const sheet = document.createElement('div');
+      sheet.className = 'sheet';
+      sheet.style.width = W + 'px';
+      sheet.style.height = H + 'px';
+      sheet.style.left = (fb.per === 2 ? W : 0) + 'px';
+      const frontNo = k * fb.per + 1;
+      const backNo = fb.per === 2 ? k * 2 + 2 : null;
+      sheet.appendChild(fbFace('front', frontNo));
+      if(backNo && backNo <= N) sheet.appendChild(fbFace('back', backNo));
+      flipBook.appendChild(sheet);
+      fb.sheets.push(sheet);
+    }
+    // starting position from a 1-based page number
+    let f = fb.per === 2 ? Math.floor((startPage - 1) / 2) : (startPage - 1);
+    // a spread shows sheet f-1's back + sheet f's front: page p (odd, right) -> f = (p-1)/2 ; page p (even, left) -> f = p/2
+    if(fb.per === 2 && startPage % 2 === 0) f = startPage / 2;
+    fb.f = Math.max(0, Math.min(fb.maxF, f));
+    fb.busy = false;
+    fbRender(false);
+  }
+
+  function fbFace(side, pageNo){
+    const face = document.createElement('div');
+    face.className = 'face ' + side;
+    const img = document.createElement('img');
+    img.alt = fb.title + ' — page ' + pageNo;
+    img.decoding = 'async';
+    img.dataset.src = pageSrc(fb.slug, pageNo);
+    face.appendChild(img);
+    return face;
+  }
+
+  function fbLoadNear(){
+    fb.sheets.forEach((sheet, k) => {
+      if(Math.abs(k - fb.f) <= 3){
+        sheet.querySelectorAll('img[data-src]').forEach(img => {
+          img.src = img.dataset.src;
+          img.removeAttribute('data-src');
+        });
+      }
+    });
+  }
+
+  function fbRender(animate){
+    fb.sheets.forEach((sheet, k) => {
+      const flipped = k < fb.f;
+      sheet.style.transform = 'rotateY(' + (flipped ? -180 : 0) + 'deg)';
+      const fr = sheet.querySelector('.face.front'), bk = sheet.querySelector('.face.back');
+      if(fr) fr.classList.toggle('top', k === fb.f);
+      if(bk) bk.classList.toggle('top', k === fb.f - 1);
+      if(!sheet.dataset.turning){
+        sheet.style.zIndex = flipped ? (k + 1) : (fb.S - k);
+      }
+    });
+    // keep the cover / back cover centred in spread mode
+    let shift = 0;
+    if(fb.per === 2){
+      if(fb.f === 0) shift = -fb.W / 2;
+      else if(fb.f === fb.S && fb.pages % 2 === 0) shift = fb.W / 2;
+    }
+    flipBook.style.transform = 'translateX(' + shift + 'px)';
+    fbLoadNear();
+    fbUpdateCount();
+  }
+
+  function fbCurrentPages(){
+    // 1-based page numbers currently visible
+    if(fb.per === 1) return [fb.f + 1];
+    const out = [];
+    if(fb.f > 0) out.push(fb.f * 2);                  // back of sheet f-1
+    if(fb.f < fb.S && (fb.f * 2 + 1) <= fb.pages) out.push(fb.f * 2 + 1); // front of sheet f
+    return out;
+  }
+
+  function fbUpdateCount(){
+    const pages = fbCurrentPages();
+    let label;
+    if(fb.per === 1) label = 'Page ' + pages[0] + ' / ' + fb.pages;
+    else if(pages.length === 1) label = (pages[0] === 1 ? 'Cover' : 'Back cover') + ' · ' + fb.pages + ' pages';
+    else label = 'Pages ' + pages[0] + '–' + pages[1] + ' / ' + fb.pages;
+    flipCount.textContent = label;
+    flipPrev.disabled = fb.f <= 0;
+    flipNext.disabled = fb.f >= fb.maxF;
+  }
+
+  function fbGo(delta){
+    if(!fb || fb.busy) return;
+    const target = fb.f + delta;
+    if(target < 0 || target > fb.maxF) return;
+    const sheet = fb.sheets[delta > 0 ? fb.f : fb.f - 1];
+    fb.busy = true;
+    sheet.dataset.turning = '1';
+    sheet.style.zIndex = fb.S + 10;
+    fb.f = target;
+    fbRender(true);
+    flipHint.style.opacity = '0';
+    let done = false;
+    const finish = () => {
+      if(done) return; done = true;
+      delete sheet.dataset.turning;
+      const k = fb.sheets.indexOf(sheet);
+      if(k > -1){ sheet.style.zIndex = (k < fb.f) ? (k + 1) : (fb.S - k); }
+      fb.busy = false;
+    };
+    sheet.addEventListener('transitionend', (e) => { if(e.target === sheet && e.propertyName === 'transform') finish(); });
+    setTimeout(finish, 1100);
+  }
+
+  function openBook(slug, trigger){
+    const meta = BOOKS[slug];
+    if(!meta) return;
+    lastTrigger = trigger || null;
+    fb = { slug, title: meta.title, pages: meta.pages, ratio: 0.707 };
+    flipTitle.innerHTML = '';
+    flipTitle.append(document.createTextNode(meta.title));
+    const small = document.createElement('small');
+    small.textContent = meta.sub + ' · ' + meta.pages + ' pages';
+    flipTitle.appendChild(small);
+    flipHint.textContent = window.matchMedia('(hover: none)').matches ? 'Swipe or tap to turn pages' : 'Click, swipe or use ← → to turn pages';
+    flipHint.style.opacity = '1';
+    flipModal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    flipFull.style.display = (document.fullscreenEnabled || document.webkitFullscreenEnabled) ? '' : 'none';
+    document.getElementById('flipClose').focus();
+    // learn the real page ratio from page 1, then build
+    const probe = new Image();
+    probe.onload = () => {
+      if(!fb || fb.slug !== slug) return;
+      fb.ratio = probe.naturalWidth / probe.naturalHeight;
+      fbBuild(1);
+    };
+    probe.onerror = () => { if(fb && fb.slug === slug) fbBuild(1); };
+    probe.src = pageSrc(slug, 1);
+  }
+
+  function closeBook(){
+    if(document.fullscreenElement && document.exitFullscreen){ document.exitFullscreen().catch(()=>{}); }
+    flipModal.classList.remove('open');
+    flipBook.innerHTML = '';
+    document.body.style.overflow = '';
+    fb = null;
+    if(lastTrigger){ lastTrigger.focus(); lastTrigger = null; }
+  }
+
+  document.querySelectorAll('.work-btn[data-book]').forEach(btn => {
+    btn.addEventListener('click', () => openBook(btn.dataset.book, btn));
+  });
+  document.getElementById('flipClose').addEventListener('click', closeBook);
+  flipNext.addEventListener('click', () => fbGo(1));
+  flipPrev.addEventListener('click', () => fbGo(-1));
+
+  flipFull.addEventListener('click', () => {
+    if(document.fullscreenElement){ document.exitFullscreen(); }
+    else if(flipModal.requestFullscreen){ flipModal.requestFullscreen().catch(()=>{}); }
+  });
+  document.addEventListener('fullscreenchange', () => {
+    flipFull.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen';
+    if(fb) setTimeout(fbRelayout, 120);
+  });
+
+  // zoom the page(s) currently showing — opens the lightbox so small text is readable
+  flipZoom.addEventListener('click', () => {
+    if(!fb) return;
+    const group = [];
+    for(let n = 1; n <= fb.pages; n++){
+      group.push({ src: pageSrc(fb.slug, n), alt: fb.title + ' — page ' + n });
+    }
+    const cur = fbCurrentPages();
+    const start = cur.length ? (cur.length === 2 ? cur[1] : cur[0]) : 1;
+    openLightbox(group, start - 1);
+  });
+
+  // gestures: swipe or tap
+  let gx = 0, gy = 0, gActive = false;
+  flipStage.addEventListener('pointerdown', (e) => { gx = e.clientX; gy = e.clientY; gActive = true; });
+  flipStage.addEventListener('pointerup', (e) => {
+    if(!gActive || !fb) return; gActive = false;
+    const dx = e.clientX - gx, dy = e.clientY - gy;
+    if(Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)){ dx < 0 ? fbGo(1) : fbGo(-1); return; }
+    if(Math.abs(dx) < 10 && Math.abs(dy) < 10 && e.target.closest('.flip-book')){
+      const rect = flipBook.getBoundingClientRect();
+      const rel = (e.clientX - rect.left) / rect.width;
+      if(fb.per === 2){
+        // in spread mode the book box includes the empty half at the cover / back cover
+        rel > 0.5 ? fbGo(1) : fbGo(-1);
+      } else {
+        rel > 0.35 ? fbGo(1) : fbGo(-1);
+      }
+    }
+  });
+  flipStage.addEventListener('pointercancel', () => { gActive = false; });
+
+  // rebuild on resize / rotation, keeping the reader on the same page
+  let resizeT = null;
+  function fbRelayout(){
+    if(!fb || !flipModal.classList.contains('open')) return;
+    const cur = fbCurrentPages();
+    const page = cur.length ? cur[cur.length - 1] : 1;
+    const start = (fb.per === 2 && cur.length === 2) ? cur[1] : page;
+    fbBuild(start);
+  }
+  window.addEventListener('resize', () => { clearTimeout(resizeT); resizeT = setTimeout(fbRelayout, 160); });
+
+  // keyboard
+  document.addEventListener('keydown', (e) => {
+    if(lightbox.classList.contains('open')){
+      if(e.key === 'Escape') closeLightbox();
+      if(e.key === 'ArrowRight' && !isZoomed && lbGroup.length > 1) lbNext();
+      if(e.key === 'ArrowLeft' && !isZoomed && lbGroup.length > 1) lbPrev();
+      return;
+    }
+    if(flipModal.classList.contains('open')){
+      if(e.key === 'Escape') closeBook();
+      if(e.key === 'ArrowRight') fbGo(1);
+      if(e.key === 'ArrowLeft') fbGo(-1);
+      return;
+    }
+    if(e.key === 'Escape' && mobileMenu.classList.contains('open')) setMenuOpen(false);
+  });
+</script>
+
+</body>
+</html>
