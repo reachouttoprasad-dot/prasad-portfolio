@@ -849,6 +849,9 @@
   }
   .social-links a:hover{ color:var(--ink); }
 
+  .reel-gallery-head{ display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+  .see-all{ font-family:var(--mono); font-size:0.78rem; letter-spacing:0.08em; color:var(--moss); border-bottom:1px solid transparent; transition:border-color .3s; }
+  .see-all:hover{ border-color:var(--moss); }
 </style>
 <script type="application/ld+json">
 {
@@ -902,7 +905,7 @@
   <div class="wrap">
     <a href="#top" class="nav-mark">Prasad Nagendra</a>
     <ul class="nav-links">
-      <li><a href="#work">Films</a></li>
+      <li><a href="films.html">Films</a></li>
       <li><a href="photography.html">Photography</a></li>
       <li><a href="design-illustrations.html">Design &amp; Illustrations</a></li>
       <li><a href="#about">About</a></li>
@@ -914,7 +917,7 @@
   </div>
   <nav id="mobileMenu" class="mobile-menu">
     <div class="mobile-menu-links">
-      <a href="#work"><span class="menu-num">01</span><span class="menu-label">Films</span></a>
+      <a href="films.html"><span class="menu-num">01</span><span class="menu-label">Films</span></a>
       <a href="photography.html"><span class="menu-num">02</span><span class="menu-label">Photography</span></a>
       <a href="design-illustrations.html"><span class="menu-num">03</span><span class="menu-label">Design &amp; Illustrations</span></a>
       <a href="#about"><span class="menu-num">04</span><span class="menu-label">About</span></a>
@@ -1048,6 +1051,7 @@
 
     <div class="reel-gallery-head reveal">
       <span class="eyebrow">More Projects</span>
+      <a href="films.html" class="see-all">See all films →</a>
     </div>
     <div class="reel-gallery-outer reveal">
      <div class="reel-gallery">

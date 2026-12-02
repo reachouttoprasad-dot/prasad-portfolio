@@ -5,6 +5,12 @@
 ## Pages
 
 - [Home / Selected Films](https://prasadnagendra.com/): Showreel, selected documentary films (One Less Orphan, Bengaluru City Police, Nagpur City Police, Kaleshwaram, Agape AIDS Orphan Care, Voice of Slum), client list, and contact details.
+- [Films](https://prasadnagendra.com/films.html): Index of film categories, each with its own page:
+  - [Docu, CSR & Fundraisers](https://prasadnagendra.com/films/docu-csr-fundraisers.html): documentaries and fundraising films for NGOs and foundations (One Less Orphan, Agape AIDS Orphan Care, Voice of Slum, HDFC Parivartan, and more).
+  - [Public Service Commercials](https://prasadnagendra.com/films/public-service-commercials.html): awareness films with Bengaluru City Police and Nagpur City Police.
+  - [Corporate Films](https://prasadnagendra.com/films/corporate-films.html): Salesforce, United Way India, Mitsubishi Electric.
+  - [Government & Political Campaigns](https://prasadnagendra.com/films/government-political-campaigns.html): Kaleshwaram, Government of Telangana programmes, AP election campaign.
+  - [Women Entrepreneur Stories](https://prasadnagendra.com/films/women-entrepreneur-stories.html): WE Hub, Government of Telangana.
 - [Photography](https://prasadnagendra.com/photography.html): Portrait, high fashion, headshot, product and fine art photography.
 - [Design & Illustrations](https://prasadnagendra.com/design-illustrations.html): Graphic novels, comics and illustrated stories (Har Ghar Ki Gudiya, A Day in the Life of Shakti, The Will to Rise: Shreya's Story, Adhikar Project), plus brochures, pamphlets, flyers, standees and posters for NGOs, foundations and government programmes.
 
