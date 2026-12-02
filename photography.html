@@ -85,19 +85,18 @@
     background: transparent;
   }
   header.site-nav .wrap{
-    display:grid;
-    grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+    display:flex;
+    flex-direction:column;
     align-items:center;
-    column-gap:16px;
+    gap:8px;
   }
   .nav-links{
     display:flex;
-    gap: clamp(14px, 2.4vw, 32px);
+    gap: clamp(22px, 3.4vw, 46px);
     list-style:none;
     white-space:nowrap;
+    justify-content:center;
   }
-  .nav-links.left{ justify-content:flex-start; }
-  .nav-links.right{ justify-content:flex-end; }
   .nav-links a{
     font-family:var(--nav-serif);
     font-size:clamp(17px, 1.55vw, 22px);
@@ -203,8 +202,8 @@
     color:var(--hero-light-dim);
   }
 
-  @media (max-width: 1180px){
-    header.site-nav .wrap{ display:flex; justify-content:space-between; }
+  @media (max-width: 820px){
+    header.site-nav .wrap{ flex-direction:row; align-items:center; justify-content:space-between; }
     .nav-links{ display:none; }
     .nav-mark{ font-size:22px; }
     .nav-toggle{ display:flex; }
@@ -492,12 +491,10 @@
 
 <header class="site-nav">
   <div class="wrap">
-    <ul class="nav-links left">
+    <a href="index.html" class="nav-mark">Prasad Nagendra</a>
+    <ul class="nav-links">
       <li><a href="index.html#work">Films</a></li>
       <li><a href="photography.html" class="current">Photography</a></li>
-    </ul>
-    <a href="index.html" class="nav-mark">Prasad Nagendra</a>
-    <ul class="nav-links right">
       <li><a href="design-illustrations.html">Design &amp; Illustrations</a></li>
       <li><a href="index.html#about">About</a></li>
       <li><a href="index.html#contact">Contact</a></li>
