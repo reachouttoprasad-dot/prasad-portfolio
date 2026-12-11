@@ -503,10 +503,10 @@
     cursor:pointer;
     border-radius: 16px;
   }
-  .project-card:nth-child(3n+1){ grid-column: span 12; aspect-ratio: 21/10; }
-  .project-card:nth-child(6){ aspect-ratio: 1/1; }
+  .project-card:first-child{ grid-column: span 12; aspect-ratio: 21/10; }
+  .project-card:nth-child(7){ aspect-ratio: 1/1; }
   @media (min-width: 761px){
-    .project-card:nth-child(5){ aspect-ratio: 1/1; }
+    .project-card:nth-child(6){ aspect-ratio: 1/1; }
   }
   @media (max-width: 760px){
     .project-card{ grid-column: span 12; }
@@ -889,8 +889,9 @@
     { "@type": "VideoObject", "position": 2, "name": "Bengaluru City Police", "description": "A citywide film on safety and civic trust", "embedUrl": "https://player.vimeo.com/video/1120577528" },
     { "@type": "VideoObject", "position": 3, "name": "Nagpur City Police", "description": "Human trafficking awareness, led by Police Didi", "embedUrl": "https://player.vimeo.com/video/1120359378" },
     { "@type": "VideoObject", "position": 4, "name": "Kaleshwaram", "description": "For the Government of Telangana", "embedUrl": "https://player.vimeo.com/video/369156781" },
-    { "@type": "VideoObject", "position": 5, "name": "Agape AIDS Orphan Care", "description": "Twenty years of care, one home at a time", "embedUrl": "https://player.vimeo.com/video/573134742" },
-    { "@type": "VideoObject", "position": 6, "name": "Voice of Slum", "description": "Education and food security in Delhi's slums", "embedUrl": "https://player.vimeo.com/video/1120543631" }
+    { "@type": "VideoObject", "position": 5, "name": "Anganwadi Teacher Educational Toolkit", "description": "For CRY (Child Rights and You), Government of Telangana", "thumbnailUrl": "https://i.vimeocdn.com/video/2236357809-5e53f067f506c54817a4b2b848295bab2467bf4e2aba220119480ccbfe9941de-d_2400", "embedUrl": "https://player.vimeo.com/video/1254511039" },
+    { "@type": "VideoObject", "position": 6, "name": "Agape AIDS Orphan Care", "description": "Twenty years of care, one home at a time", "embedUrl": "https://player.vimeo.com/video/573134742" },
+    { "@type": "VideoObject", "position": 7, "name": "Voice of Slum", "description": "Education and food security in Delhi's slums", "embedUrl": "https://player.vimeo.com/video/1120543631" }
   ]
 }
 </script>
@@ -1021,6 +1022,17 @@
           <div>
             <h3>Kaleshwaram</h3>
             <span class="coord">For the Government of Telangana</span>
+          </div>
+          <span class="project-watch">Watch</span>
+        </div>
+      </a>
+
+      <a class="project-card" href="https://vimeo.com/1254511039" target="_blank" rel="noopener">
+        <img src="https://i.vimeocdn.com/video/2236357809-5e53f067f506c54817a4b2b848295bab2467bf4e2aba220119480ccbfe9941de-d_2400?region=us" alt="Anganwadi Teacher Educational Toolkit film still" loading="lazy">
+        <div class="project-meta">
+          <div>
+            <h3>Anganwadi Teacher Educational Toolkit</h3>
+            <span class="coord">For CRY (Child Rights and You)</span>
           </div>
           <span class="project-watch">Watch</span>
         </div>
